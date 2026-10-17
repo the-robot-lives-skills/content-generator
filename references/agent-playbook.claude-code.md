@@ -160,11 +160,11 @@ steps:
     output: Shortlist of 2-3 candidate tools
 
   - name: Read use-case guide
-    action: Read fim/use-case/<category>.md for overview
+    action: Read references/fim/use-case/<category>.md for overview
     output: Tool comparison with trade-offs
 
   - name: Read solution detail
-    action: Read fim/solution/<tool>.md for implementation
+    action: Read references/fim/solution/<tool>.md for implementation
     output: Installation, API, code examples
 
   - name: Generate media code
@@ -173,12 +173,12 @@ steps:
 ```
 
 **Category mapping for common content needs:**
-- Tutorial with architecture → `fim/solution/mermaid.md` or `fim/solution/plantuml.md`
-- Data-heavy article → `fim/solution/chart_js.md` or `fim/solution/d3_js.md`
-- API flow explanation → `fim/use-case/diagram-generation.md`
-- Geographic content → `fim/use-case/geospatial-mapping.md`
-- Scientific/math → `fim/use-case/mathematical-scientific.md`
-- Music content → `fim/use-case/music-notation.md`
+- Tutorial with architecture → `references/fim/solution/mermaid.md` or `references/fim/solution/plantuml.md`
+- Data-heavy article → `references/fim/solution/chart_js.md` or `references/fim/solution/d3_js.md`
+- API flow explanation → `references/fim/use-case/diagram-generation.md`
+- Geographic content → `references/fim/use-case/geospatial-mapping.md`
+- Scientific/math → `references/fim/use-case/mathematical-scientific.md`
+- Music content → `references/fim/use-case/music-notation.md`
 
 ## Tool Usage
 
