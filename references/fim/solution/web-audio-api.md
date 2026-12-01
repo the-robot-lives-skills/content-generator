@@ -61,7 +61,7 @@ oscillator.stop(audioContext.currentTime + 2);
 - Game sound engines
 - Audio visualization
 
-## NPL-FIM Integration
+## FIM Integration
 ```typescript
 // Example FIM descriptor for Web Audio synthesis
 const webAudioFIM = {

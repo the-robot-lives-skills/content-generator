@@ -66,7 +66,7 @@ Velocity(element, {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Velocity animation controller
 const velocityController = {

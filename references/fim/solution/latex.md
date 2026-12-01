@@ -43,10 +43,10 @@ pdflatex document.tex
 pdflatex document.tex
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```typescript
-// Generate LaTeX from NPL
-const equation = npl.parse("∫₀^∞ e^(-x²) dx");
+// Generate LaTeX from FIM
+const equation = fim.parse("∫₀^∞ e^(-x²) dx");
 const latex = equation.toLaTeX(); // "\int_0^\infty e^{-x^2} dx"
 ```
 

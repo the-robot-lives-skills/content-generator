@@ -53,8 +53,8 @@ Token buckets, leaky buckets, sliding windows.
 - CI pipelines that auto-build slides from repo content
 - Lightweight internal talks and lightning presentations
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜marp-deck|marp|FIM@1.0⌝
 format: marp-markdown
 theme: gaia | uncover | custom-css
@@ -63,4 +63,4 @@ cli: marp-cli
 ⌞marp-deck⌟
 ```
 
-NPL agents use Marp when the goal is a quick Markdown-authored deck that may need to ship as PDF or editable PPTX.
+FIM agents use Marp when the goal is a quick Markdown-authored deck that may need to ship as PDF or editable PPTX.

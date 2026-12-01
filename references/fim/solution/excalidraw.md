@@ -49,8 +49,8 @@ const svg = await exportToSvg({ elements, appState, files: null })
 - Annotated diagrams that stay editable
 - Sketchified versions of formal Mermaid diagrams
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜excalidraw-sketch|excalidraw|FIM@1.0⌝
 format: excalidraw-json
 render: exportToSvg | exportToBlob
@@ -60,4 +60,4 @@ style: hand-drawn
 ⌞excalidraw-sketch⌟
 ```
 
-NPL agents produce Excalidraw scenes (authored or converted from Mermaid) when content benefits from an approachable, hand-drawn diagram style.
+FIM agents produce Excalidraw scenes (authored or converted from Mermaid) when content benefits from an approachable, hand-drawn diagram style.

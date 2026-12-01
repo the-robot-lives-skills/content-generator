@@ -68,7 +68,7 @@ text.fill = '#333';
 text.family = 'Arial, sans-serif';
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Two.js graphics controller
 const twoController = {

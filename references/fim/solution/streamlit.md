@@ -1,4 +1,4 @@
-# NPL-FIM: streamlit
+# FIM: streamlit
 🎈 Fast way to build and share data apps
 
 ## Installation

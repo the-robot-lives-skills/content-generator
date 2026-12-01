@@ -474,8 +474,8 @@ function subscribeToScoreUpdates(scoreId, accessToken) {
 - **Content Management**: Digital music libraries, institutional repositories
 - **Workflow Integration**: DAW plugins, notation software connectors
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⟪flat-api|score-management⟫
 →authentication OAuth2Flow[clientId, redirectUri, scope]
 →score Create[title, musicXML, privacy, collaboration]

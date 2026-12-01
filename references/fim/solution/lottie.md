@@ -57,7 +57,7 @@ window.addEventListener('scroll', () => {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Lottie controller pattern
 const lottieController = {

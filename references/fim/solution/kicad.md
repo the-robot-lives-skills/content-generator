@@ -46,7 +46,7 @@ for module in board.GetModules():
 - Large installation
 - No built-in simulation
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: kicad
 format: kicad_v6

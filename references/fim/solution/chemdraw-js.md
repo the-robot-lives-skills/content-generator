@@ -91,11 +91,11 @@ const rxnSvg = rxn.get_svg();
 document.getElementById('reaction').innerHTML = rxnSvg;
 ```
 
-## NPL-FIM Chemistry Integration
+## FIM Chemistry Integration
 ```javascript
-// Parse NPL chemistry notation
-const nplMol = "benzene{C6H6} + Br2 → bromobenzene{C6H5Br} + HBr";
-const reaction = parseNPLChemistry(nplMol);
+// Parse FIM chemistry notation
+const fimMol = "benzene{C6H6} + Br2 → bromobenzene{C6H5Br} + HBr";
+const reaction = parseFIMChemistry(fimMol);
 const ketcherData = reaction.toKetcher();
 ketcher.setMolecule(ketcherData);
 ```

@@ -1,4 +1,4 @@
-# NPL-FIM Metadata Inventory
+# FIM Metadata Inventory
 
 **Generated**: 2025-09-17 06:30:00 UTC
 **Updated**: 2026-06-14 — added 19 Publishing & Distribution output formats (see category below)
@@ -317,7 +317,7 @@ The following solutions have dedicated use-case mapping files in subdirectories:
 ## Quality Assessment
 
 ### File Consistency
-- All solution files follow NPL-FIM metadata structure
+- All solution files follow FIM metadata structure
 - Consistent naming conventions across all files
 - Proper categorization and tagging implemented
 - Cross-references between solutions and use-cases maintained
@@ -326,7 +326,7 @@ The following solutions have dedicated use-case mapping files in subdirectories:
 - Each solution file contains: description, syntax, examples, mappings
 - Use-case files include: overview, solutions, examples, workflows
 - Nested use-case files provide solution-specific implementation details
-- All files include proper NPL formatting and metadata
+- All files include proper prompt formatting and metadata
 
 ## System Files
 
@@ -346,4 +346,4 @@ The following solutions have dedicated use-case mapping files in subdirectories:
 
 ---
 
-**Inventory Complete**: NPL-FIM metadata generation project delivered all 228 solution, use-case, and nested mapping files (4 optional verbose use-case variants outstanding) with comprehensive coverage across all major technology categories and use-cases.
+**Inventory Complete**: FIM metadata generation project delivered all 228 solution, use-case, and nested mapping files (4 optional verbose use-case variants outstanding) with comprehensive coverage across all major technology categories and use-cases.

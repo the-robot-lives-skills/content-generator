@@ -41,7 +41,7 @@ apt-get install texlive-pictures
 - Compilation time for complex circuits
 - Not interactive
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: circuitikz
 output: pdf|svg

@@ -42,7 +42,7 @@ pip install vcd2wavedrom
 - Limited to digital timing
 - No analog waveforms
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 format: wavejson
 version: 2.0

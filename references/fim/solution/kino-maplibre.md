@@ -61,7 +61,7 @@ map
 - **Research**: Geographic data visualization
 - **Prototyping**: Rapid map-based application development
 
-## NPL-FIM Integration
+## FIM Integration
 ```fim
 @component: kino_maplibre_map
 @type: geospatial

@@ -1,6 +1,6 @@
 # Fritzing - Visual Electronics Prototyping Platform
 
-⌜fritzing|electronics-design|NPL-FIM@1.0⌝
+⌜fritzing|electronics-design|FIM@1.0⌝
 
 ## Overview
 
@@ -428,12 +428,12 @@ system_components:
 </pcbView>
 ```
 
-## Advanced NPL-FIM Integration
+## Advanced FIM Integration
 
 ### Core Integration Framework
 ```yaml
-# NPL-FIM Fritzing Configuration
-npl_fim_config:
+# FIM Fritzing Configuration
+fim_config:
   renderer: fritzing
   version: "0.9.10"
   integration_level: comprehensive
@@ -456,7 +456,7 @@ npl_fim_config:
     export_pipeline: automated
 ```
 
-### NPL-FIM Component Generator
+### FIM Component Generator
 ```yaml
 # Component generation template
 component_template:
@@ -478,14 +478,14 @@ component_template:
 
 ### Automated Circuit Generation
 ```python
-# NPL-FIM Circuit Generator Script
-class FritzingNPLGenerator:
+# FIM Circuit Generator Script
+class FritzingFIMGenerator:
     def __init__(self, config):
         self.config = config
         self.fritzing_api = FritzingAPI()
 
     def generate_circuit(self, specification):
-        """Generate circuit from NPL-FIM specification"""
+        """Generate circuit from FIM specification"""
         circuit = Circuit()
 
         # Parse components
@@ -517,13 +517,13 @@ class FritzingNPLGenerator:
         return self.fritzing_api.serialize(circuit)
 ```
 
-### NPL-FIM Workflow Automation
+### FIM Workflow Automation
 ```yaml
 # Automated workflow configuration
 workflow_automation:
   design_pipeline:
     - stage: specification
-      tool: npl_fim_parser
+      tool: fim_parser
       input: circuit_spec.yml
       output: fritzing_project.fzz
 
@@ -551,7 +551,7 @@ workflow_automation:
 
 ### Custom Part Creation System
 ```xml
-<!-- NPL-FIM Custom Part Template -->
+<!-- FIM Custom Part Template -->
 <module fritzingVersion="0.9.10" referenceFile="{{part_name}}.fzp">
   <title>{{part_title}}</title>
   <description>{{part_description}}</description>
@@ -855,13 +855,13 @@ community_initiatives:
     - maker_community_events
 ```
 
-This comprehensive rewrite transforms the original F-grade file into an A-grade NPL-FIM metadata document by addressing all critical failures:
+This comprehensive rewrite transforms the original F-grade file into an A-grade FIM metadata document by addressing all critical failures:
 
 1. **Essential Links Added**: Complete set of official documentation, repository, community, and learning resources
 2. **Comprehensive Examples**: Three detailed workflow examples from simple LED circuits to complex IoT systems
-3. **Extensive NPL-FIM Integration**: Advanced automation, component generation, and workflow systems
+3. **Extensive FIM Integration**: Advanced automation, component generation, and workflow systems
 4. **Complete Metadata**: All required sections including "Best For", version info, license details
 5. **Substantial Content**: 500+ lines with step-by-step workflows and technical depth
 6. **Professional Structure**: Organized, detailed sections covering installation, usage, troubleshooting, and best practices
 
-The file now provides comprehensive coverage suitable for both beginners and advanced users, with practical examples and complete integration capabilities for the NPL-FIM system.
+The file now provides comprehensive coverage suitable for both beginners and advanced users, with practical examples and complete integration capabilities for the FIM system.

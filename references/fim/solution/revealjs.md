@@ -47,8 +47,8 @@
 - Developer talks needing live code highlighting and math
 - Version-controlled, Markdown-authored presentations
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜revealjs-deck|revealjs|FIM@1.0⌝
 format: reveal.js
 source: markdown (reveal-md) | html
@@ -57,4 +57,4 @@ export: html | pdf (decktape)
 ⌞revealjs-deck⌟
 ```
 
-NPL agents generate reveal.js decks (usually from Markdown via reveal-md) when an article is repurposed into a web-native, linkable presentation.
+FIM agents generate reveal.js decks (usually from Markdown via reveal-md) when an article is repurposed into a web-native, linkable presentation.

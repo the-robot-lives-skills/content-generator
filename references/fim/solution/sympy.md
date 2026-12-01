@@ -71,11 +71,11 @@ inv = M.inv()  # Matrix([[-2, 1], [3/2, -1/2]])
 eigenvals = M.eigenvals()  # {-0.372: 1, 5.372: 1}
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```python
-# Parse NPL expression
-from npl_fim import parse_math
-npl_expr = "∂²f/∂x² + ∂²f/∂y² = 0"
-sympy_eq = parse_math(npl_expr).to_sympy()
+# Parse FIM expression
+from fim import parse_math
+fim_expr = "∂²f/∂x² + ∂²f/∂y² = 0"
+sympy_eq = parse_math(fim_expr).to_sympy()
 solution = solve(sympy_eq)
 ```

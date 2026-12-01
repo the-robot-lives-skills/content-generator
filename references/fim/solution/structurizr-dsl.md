@@ -67,8 +67,8 @@ workspace "System Architecture" {
 - Teams needing consistent architecture diagrams
 - Architecture-as-code workflows
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 @external-visualization structurizr
   type: "architecture"
   format: "dsl"

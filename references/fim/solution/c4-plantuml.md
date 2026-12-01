@@ -58,7 +58,7 @@ Rel(api, email, "Sends emails", "SMTP")
 - Teams already using PlantUML
 - CI/CD documentation pipelines
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 type: architecture_diagram
 renderer: plantuml_c4

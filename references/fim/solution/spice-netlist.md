@@ -52,7 +52,7 @@ Eout out 0 in+ in- 1e6
 - Error-prone syntax
 - Manual node numbering
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 format: spice3
 simulator: [ngspice, ltspice, hspice]

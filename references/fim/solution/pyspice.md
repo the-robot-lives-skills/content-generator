@@ -45,7 +45,7 @@ analysis = simulator.transient(step_time=1@u_us,
 - Convergence issues
 - Limited component library
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: pyspice
 simulator: ngspice|xyce

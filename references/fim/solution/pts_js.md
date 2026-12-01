@@ -84,7 +84,7 @@ space.add({
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Creative patterns with Pts
 const ptsPatterns = {

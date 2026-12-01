@@ -49,8 +49,8 @@ content/
 - **Large content sites** - 10,000+ pages with fast builds
 - **Developer blogs** - Syntax highlighting, code blocks
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜hugo-builder|hugo|FIM@1.0⌝
 engine: hugo
 content_dir: content/
@@ -61,4 +61,4 @@ build_drafts: false
 ⌞hugo-builder⌟
 ```
 
-NPL agents leverage Hugo for rapid static site generation, documentation deployment, and multilingual content management through FIM's unified build interface.
+FIM agents leverage Hugo for rapid static site generation, documentation deployment, and multilingual content management through FIM's unified build interface.

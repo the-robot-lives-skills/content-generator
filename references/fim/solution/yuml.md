@@ -41,7 +41,7 @@ Simple online UML diagram service using text descriptions. [Docs](https://yuml.m
 ## Best For
 `quick-sketches`, `documentation`, `teaching`, `blog-posts`, `README-diagrams`
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 fim_mode: yuml_diagram
 request: |

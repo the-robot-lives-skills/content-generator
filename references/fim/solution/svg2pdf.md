@@ -63,7 +63,7 @@ doc.svg(svgElement, {
 - Reports with embedded graphics
 - Print-ready documents from web visualizations
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 solution_type: svg-to-pdf
 vector_preservation: true

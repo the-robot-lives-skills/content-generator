@@ -74,7 +74,7 @@ stream.on('finish', () => {
 - Server-side PDF creation
 - Client-side PDF generation
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 format: pdfkit
 capabilities: [document, vector, image, form]

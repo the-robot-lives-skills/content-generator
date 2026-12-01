@@ -1,14 +1,14 @@
-# Mermaid Diagram Generation - Comprehensive NPL-FIM Implementation Guide
+# Mermaid Diagram Generation - Comprehensive FIM Implementation Guide
 
 ## Overview
-Mermaid is a powerful JavaScript library that enables declarative diagram creation using simple markdown-inspired text syntax. This comprehensive guide provides complete NPL-FIM integration patterns for generating professional diagrams without false starts or incomplete implementations.
+Mermaid is a powerful JavaScript library that enables declarative diagram creation using simple markdown-inspired text syntax. This comprehensive guide provides complete FIM integration patterns for generating professional diagrams without false starts or incomplete implementations.
 
 **Core Advantage**: Transform text descriptions into publication-ready diagrams with zero design overhead, perfect for technical documentation, system architecture, and process visualization.
 
-## NPL-FIM Direct Unramp
+## FIM Direct Unramp
 
 ### Immediate Start Configuration
-```npl
+```fim
 @fim:mermaid {
   diagram_type: "flowchart" | "sequence" | "gantt" | "class" | "state" | "er" | "journey" | "gitgraph" | "pie" | "requirement" | "c4"
   auto_layout: true
@@ -61,7 +61,7 @@ Mermaid is a powerful JavaScript library that enables declarative diagram creati
     <div id="diagram-container" class="diagram-container"></div>
 
     <script>
-        // NPL-FIM Mermaid Configuration
+        // FIM Mermaid Configuration
         mermaid.initialize({
             startOnLoad: true,
             theme: 'default',
@@ -181,7 +181,7 @@ Mermaid is a powerful JavaScript library that enables declarative diagram creati
 **Use Case**: Process flows, decision trees, system workflows
 
 ```javascript
-// NPL-FIM Flowchart Generator
+// FIM Flowchart Generator
 class FlowchartGenerator {
     constructor(config = {}) {
         this.config = {
@@ -266,7 +266,7 @@ const flowchartDefinition = flowchartGen.generateProcessFlow(processSteps);
 **Use Case**: API interactions, message flows, protocol documentation
 
 ```javascript
-// NPL-FIM Sequence Diagram Generator
+// FIM Sequence Diagram Generator
 class SequenceGenerator {
     constructor(config = {}) {
         this.config = {
@@ -347,7 +347,7 @@ const sequenceDefinition = seqGen.generateAPIFlow(apiParticipants, apiInteractio
 **Use Case**: Project timelines, resource planning, milestone tracking
 
 ```javascript
-// NPL-FIM Gantt Chart Generator
+// FIM Gantt Chart Generator
 class GanttGenerator {
     constructor(config = {}) {
         this.config = {
@@ -444,7 +444,7 @@ const ganttDefinition = ganttGen.generateProjectTimeline(projectData);
 **Use Case**: System architecture, OOP design, database schemas
 
 ```javascript
-// NPL-FIM Class Diagram Generator
+// FIM Class Diagram Generator
 class ClassDiagramGenerator {
     constructor(config = {}) {
         this.config = {
@@ -592,7 +592,7 @@ const classDefinition = classGen.generateSystemArchitecture(systemClasses, syste
 
 ### Theme Customization
 ```javascript
-// NPL-FIM Theme Configuration
+// FIM Theme Configuration
 const customTheme = {
     theme: 'base',
     themeVariables: {
@@ -618,7 +618,7 @@ mermaid.initialize({
 
 ### Export Configurations
 ```javascript
-// NPL-FIM Export Utilities
+// FIM Export Utilities
 class DiagramExporter {
     constructor() {
         this.formats = ['svg', 'png', 'pdf'];
@@ -679,7 +679,7 @@ const exporter = new DiagramExporter();
 
 ### Complete Server Setup
 ```javascript
-// server.js - NPL-FIM Server-side Diagram Generation
+// server.js - FIM Server-side Diagram Generation
 const express = require('express');
 const { createRequire } = require('module');
 const require = createRequire(import.meta.url);
@@ -771,7 +771,7 @@ class ServerDiagramGenerator {
 
     start(port = 3000) {
         this.app.listen(port, () => {
-            console.log(`NPL-FIM Mermaid Server running on port ${port}`);
+            console.log(`FIM Mermaid Server running on port ${port}`);
         });
     }
 }
@@ -801,7 +801,7 @@ async function generateServerDiagram(definition) {
 ### Complete Command-Line Interface
 ```bash
 #!/bin/bash
-# mermaid-cli.sh - NPL-FIM CLI Tool
+# mermaid-cli.sh - FIM CLI Tool
 
 setup_mermaid_cli() {
     npm install -g @mermaid-js/mermaid-cli
@@ -880,7 +880,7 @@ esac
 
 ### React Component Integration
 ```jsx
-// MermaidDiagram.jsx - NPL-FIM React Component
+// MermaidDiagram.jsx - FIM React Component
 import React, { useEffect, useRef, useState } from 'react';
 import mermaid from 'mermaid';
 
@@ -975,7 +975,7 @@ export default App;
 
 ### Vue.js Integration
 ```vue
-<!-- MermaidDiagram.vue - NPL-FIM Vue Component -->
+<!-- MermaidDiagram.vue - FIM Vue Component -->
 <template>
   <div
     ref="diagramContainer"
@@ -1080,9 +1080,9 @@ export default {
 ### Package.json Configuration
 ```json
 {
-  "name": "npl-fim-mermaid-generator",
+  "name": "fim-mermaid-generator",
   "version": "1.0.0",
-  "description": "Complete NPL-FIM Mermaid diagram generation toolkit",
+  "description": "Complete FIM Mermaid diagram generation toolkit",
   "main": "index.js",
   "scripts": {
     "start": "node server.js",
@@ -1107,7 +1107,7 @@ export default {
 
 ### Docker Configuration
 ```dockerfile
-# Dockerfile - NPL-FIM Mermaid Service
+# Dockerfile - FIM Mermaid Service
 FROM node:18-alpine
 
 # Install Chrome dependencies for Puppeteer
@@ -1296,7 +1296,7 @@ if (!checkBrowserSupport()) {
 
 #### Lazy Loading Implementation
 ```javascript
-// NPL-FIM Lazy Loading for Large Documents
+// FIM Lazy Loading for Large Documents
 class LazyMermaidLoader {
     constructor() {
         this.observer = new IntersectionObserver(
@@ -1342,7 +1342,7 @@ document.querySelectorAll('.lazy-mermaid').forEach(el => {
 
 ### 1. Code Organization
 ```javascript
-// NPL-FIM Project Structure
+// FIM Project Structure
 src/
 ├── components/
 │   ├── MermaidDiagram.js
@@ -1397,7 +1397,7 @@ class DiagramErrorHandler {
 ### 3. Testing Strategy
 ```javascript
 // Jest tests for diagram generation
-describe('NPL-FIM Mermaid Generators', () => {
+describe('FIM Mermaid Generators', () => {
     test('FlowchartGenerator creates valid syntax', () => {
         const generator = new FlowchartGenerator();
         const steps = [
@@ -1431,7 +1431,7 @@ describe('NPL-FIM Mermaid Generators', () => {
 
 ## Advantages and Limitations
 
-### Mermaid Advantages for NPL-FIM
+### Mermaid Advantages for FIM
 - **Text-based**: Version control friendly, easy to diff
 - **Declarative**: Focus on content, not layout details
 - **Comprehensive**: Supports 10+ diagram types
@@ -1448,7 +1448,7 @@ describe('NPL-FIM Mermaid Generators', () => {
 - **Print quality**: May require optimization for high-DPI displays
 - **Browser dependency**: Requires JavaScript runtime
 
-### NPL-FIM Mitigation Strategies
+### FIM Mitigation Strategies
 ```javascript
 // Address common limitations
 const optimizationStrategies = {
@@ -1460,4 +1460,4 @@ const optimizationStrategies = {
 };
 ```
 
-This comprehensive guide provides everything needed for NPL-FIM to generate professional Mermaid diagrams without false starts. The implementation covers all major diagram types, configuration options, integration patterns, and troubleshooting scenarios, ensuring robust diagram generation capabilities across any development environment.
+This comprehensive guide provides everything needed for FIM to generate professional Mermaid diagrams without false starts. The implementation covers all major diagram types, configuration options, integration patterns, and troubleshooting scenarios, ensuring robust diagram generation capabilities across any development environment.

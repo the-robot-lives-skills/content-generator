@@ -1,4 +1,4 @@
-# WebGL NPL-FIM Solution
+# WebGL FIM Solution
 
 WebGL provides low-level GPU-accelerated graphics using OpenGL ES shaders directly in browsers.
 
@@ -62,15 +62,15 @@ gl.bindBuffer(gl.ARRAY_BUFFER, vertexBuffer);
 gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:webgl⟩
+⟨fim:fim:webgl⟩
 shaders: custom_glsl
 buffers: [vertex, index, texture]
 techniques: instanced_rendering
 api: webgl2
-⟨/npl:fim:webgl⟩
+⟨/fim:fim:webgl⟩
 ```
 
 ## Key Features

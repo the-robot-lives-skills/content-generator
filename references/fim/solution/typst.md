@@ -56,17 +56,17 @@ typst watch document.typ
 typst compile document.typ output.png --format png
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```typescript
-// Convert NPL to Typst syntax
-const equation = npl.parse("∫₀^∞ e^(-x²) dx");
+// Convert FIM to Typst syntax
+const equation = fim.parse("∫₀^∞ e^(-x²) dx");
 const typst = equation.toTypst(); // "integral_0^infinity e^(-x^2) d x"
 
-// Generate Typst document from NPL template
-npl.compile({
+// Generate Typst document from FIM template
+fim.compile({
   format: 'typst',
   template: 'academic-paper',
-  content: nplDocument
+  content: fimDocument
 });
 ```
 

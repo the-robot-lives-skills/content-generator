@@ -86,7 +86,7 @@ mask.add(draw.circle(100).fill('#fff').center(150, 150));
 rect.maskWith(mask);
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // SVG.js controller patterns
 const svgController = {

@@ -1,4 +1,4 @@
-# NPL-FIM Media Processing Implementation Guide
+# FIM Media Processing Implementation Guide
 
 ## Overview
 Comprehensive implementation guide for media processing using FFmpeg, Python PIL/OpenCV, and ImageMagick. Focus on practical commands and code samples for production-ready media workflows.

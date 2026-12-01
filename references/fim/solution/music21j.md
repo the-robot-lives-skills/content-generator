@@ -64,7 +64,7 @@ s.playStream();
 - Academic musicology tools
 - Simple notation editing
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 category: music
 subcategory: analysis

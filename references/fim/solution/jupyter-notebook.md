@@ -50,8 +50,8 @@ jupyter nbconvert --to html rate_limiting.ipynb      # or: markdown, pdf, slides
 - Reproducible research write-ups shared on GitHub/Colab
 - Source for `jupyter-book`/Quarto multi-notebook publications
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜jupyter-author|ipynb|FIM@1.0⌝
 format: ipynb (nbformat v4)
 build: nbformat
@@ -61,4 +61,4 @@ vcs: jupytext-paired
 ⌞jupyter-author⌟
 ```
 
-NPL agents author `.ipynb` with nbformat (optionally parameterized via papermill) when content must be runnable and reproducible, then export with nbconvert for publishing.
+FIM agents author `.ipynb` with nbformat (optionally parameterized via papermill) when content must be runnable and reproducible, then export with nbconvert for publishing.

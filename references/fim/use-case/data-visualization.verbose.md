@@ -1,4 +1,4 @@
-# NPL-FIM Data Visualization Code Generation Guide
+# FIM Data Visualization Code Generation Guide
 
 ## Core Mission
 This guide trains FIM to generate complete, production-ready data visualization code with proper setup, dependencies, and progressive complexity examples. Focus: immediate code generation with working implementations.

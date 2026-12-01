@@ -89,7 +89,7 @@ function draw() {
 }
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Creative coding patterns
 const processingPatterns = {

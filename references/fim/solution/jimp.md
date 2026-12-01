@@ -63,7 +63,7 @@ Jimp.read(imageUrl).then(image => {
 - Quick prototyping
 - Browser-based image manipulation
 
-## NPL-FIM Integration
+## FIM Integration
 ```fim
 <fim-image-edit src="image.jpg" processor="jimp">
   resize: 512x512

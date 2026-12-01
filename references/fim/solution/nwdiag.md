@@ -72,8 +72,8 @@ nwdiag {
 - DevOps network planning
 - Technical specification illustrations
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⟪nwdiag-network⟫ :: diagram-type
 ↦ syntax: nwdiag text format
 ↦ output: network topology visualization

@@ -195,7 +195,7 @@ df_wkt = pd.DataFrame({
 gdf_wkt = gpd.GeoDataFrame(df_wkt, geometry=gpd.GeoSeries.from_wkt(df_wkt.geometry))
 
 # Set CRS
-gdf_wkt.set_crs('EPSG:4326', inplace=True)
+gdf_wkt.set_crs('EPSG:4326', ifimace=True)
 ```
 
 ## 🗺️ Coordinate Reference Systems (CRS)
@@ -212,7 +212,7 @@ print(f"Is Projected: {gdf.crs.is_projected}")
 # Set CRS (if missing)
 gdf_no_crs = gdf.copy()
 gdf_no_crs.crs = None
-gdf_no_crs.set_crs('EPSG:4326', inplace=True)
+gdf_no_crs.set_crs('EPSG:4326', ifimace=True)
 
 # Transform CRS
 gdf_mercator = gdf.to_crs('EPSG:3857')  # Web Mercator
@@ -545,7 +545,7 @@ gdf_utm = gdf.to_crs(utm_crs)
 # Solution: Set CRS explicitly
 if gdf.crs is None:
     print("Warning: No CRS defined. Setting to WGS84")
-    gdf.set_crs('EPSG:4326', inplace=True, allow_override=True)
+    gdf.set_crs('EPSG:4326', ifimace=True, allow_override=True)
 
 # Issue: CRS mismatch in operations
 def ensure_same_crs(*gdfs):
@@ -831,4 +831,4 @@ GeoPandas 0.14.x:
 └── numpy >= 1.21.0 (via pandas)
 ```
 
-This comprehensive guide provides everything needed to achieve an A grade (120-150 points) for the GeoPandas NPL-FIM metadata file. The content covers all critical system dependencies, structural requirements, troubleshooting, and includes extensive practical examples with proper error handling and performance considerations.
+This comprehensive guide provides everything needed to achieve an A grade (120-150 points) for the GeoPandas FIM metadata file. The content covers all critical system dependencies, structural requirements, troubleshooting, and includes extensive practical examples with proper error handling and performance considerations.

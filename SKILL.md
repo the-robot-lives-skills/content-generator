@@ -252,7 +252,7 @@ plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana /
 `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan + prompts** →
 generate → agent critique + user feedback loop → proceed only with the
 user-selected direction. Tool detection: `generate-media-prompt` CLI first,
-npl-mcp media tool when live, inline SVG/HTML fallback with disclosed downgrade.
+MCP media tool when live, inline SVG/HTML fallback with disclosed downgrade.
 
 This skill's mockups: article hero and social-card concepts.
 Gate trigger: any task producing article or social visual packages (cover art, OG cards, diagram styling).

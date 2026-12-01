@@ -53,8 +53,8 @@ Here is a live chart rendered from frontmatter data:
 - Design-system docs where examples render the actual components
 - Newsletter web archives that need richer-than-Markdown layout
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜mdx-author|mdx|FIM@1.0⌝
 format: mdx
 runtime: next.js | astro | docusaurus
@@ -64,4 +64,4 @@ output: react-module | static-html
 ⌞mdx-author⌟
 ```
 
-NPL agents emit MDX when an article needs interactive components, mapping abstract "media blocks" to imported React components while keeping prose in portable Markdown.
+FIM agents emit MDX when an article needs interactive components, mapping abstract "media blocks" to imported React components while keeping prose in portable Markdown.

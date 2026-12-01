@@ -59,7 +59,7 @@ fop -fo document.fo -pdf document.pdf
 - Organizations with established XML workflows
 - Content requiring long-term archival in standard format
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 format: docbook
 version: "5.1"

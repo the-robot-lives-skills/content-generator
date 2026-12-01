@@ -81,7 +81,7 @@ const node = rcSvg.rectangle(10, 10, 200, 100, {
 svg.appendChild(node);
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Rough.js sketchy patterns
 const roughPatterns = {

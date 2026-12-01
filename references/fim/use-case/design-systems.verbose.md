@@ -1,4 +1,4 @@
-# Design Systems: NPL-FIM Generation Framework
+# Design Systems: FIM Generation Framework
 
 *Comprehensive guide for generating production-ready design systems with React/TypeScript*
 

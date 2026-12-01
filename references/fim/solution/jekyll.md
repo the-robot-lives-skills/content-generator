@@ -55,8 +55,8 @@ categories: jekyll update
 - Small to medium marketing sites
 - Academic and research websites
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜jekyll-builder|jekyll|FIM@1.0⌝
 format: jekyll
 engine: ruby
@@ -67,4 +67,4 @@ output: static-html
 ⌞jekyll-builder⌟
 ```
 
-NPL agents can generate Jekyll-compatible content with proper front matter, leverage Liquid templates for dynamic scaffolding, and automate GitHub Pages deployment workflows through FIM's unified interface.
+FIM agents can generate Jekyll-compatible content with proper front matter, leverage Liquid templates for dynamic scaffolding, and automate GitHub Pages deployment workflows through FIM's unified interface.

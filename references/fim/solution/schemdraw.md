@@ -38,7 +38,7 @@ with schemdraw.Drawing() as d:
 - Manual layout required
 - Limited automatic routing
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: schemdraw
 language: python

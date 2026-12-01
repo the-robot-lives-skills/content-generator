@@ -38,11 +38,11 @@ katex.render("E = mc^2", document.getElementById('equation'), {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
-// Fast render NPL expressions
-const nplExpr = "∫[0→π] sin(x) dx";
-const texExpr = nplToTeX(nplExpr);
+// Fast render FIM expressions
+const fimExpr = "∫[0→π] sin(x) dx";
+const texExpr = fimToTeX(fimExpr);
 katex.render(texExpr, element, {
   macros: {
     "\\RR": "\\mathbb{R}",

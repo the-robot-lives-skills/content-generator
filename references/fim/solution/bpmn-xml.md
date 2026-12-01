@@ -58,8 +58,8 @@ npm install bpmn-moddle
 ## Best For
 `business-processes`, `workflow-automation`, `enterprise-integration`, `compliance-documentation`, `executable-workflows`
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 @fim-render format=bpmn-xml engine=bpmn-js
   source: ./process.bpmn
   options:

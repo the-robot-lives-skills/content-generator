@@ -15,7 +15,7 @@ export default function handler(req) {
       <div style={{ display: 'flex', flexDirection: 'column', width: '100%',
         height: '100%', padding: 64, background: '#0b0b0b', color: '#fff' }}>
         <div style={{ fontSize: 64, fontWeight: 700 }}>{title}</div>
-        <div style={{ marginTop: 'auto', fontSize: 28 }}>noizu.com</div>
+        <div style={{ marginTop: 'auto', fontSize: 28 }}>acme.example</div>
       </div>
     ),
     { width: 1200, height: 630 }
@@ -53,8 +53,8 @@ silicon rate_limiter.rs -o card.png --theme "Dracula" --background "#0b0b0b"
 - Branded thumbnails for newsletter and series headers
 - Dynamic cards driven by query params (title, tag)
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜og-image|og|FIM@1.0⌝
 format: png (1200x630)
 render: satori+resvg | playwright-screenshot
@@ -64,4 +64,4 @@ output: social-preview-image
 ⌞og-image⌟
 ```
 
-NPL agents generate OG/social images (Satori for layout cards, Silicon/Carbon for code) to maximize share CTR in the discovery stage of the funnel.
+FIM agents generate OG/social images (Satori for layout cards, Silicon/Carbon for code) to maximize share CTR in the discovery stage of the funnel.

@@ -1,4 +1,4 @@
-# VTK.js NPL-FIM Solution
+# VTK.js FIM Solution
 
 VTK.js provides scientific visualization for medical imaging, engineering simulations, and data analysis.
 
@@ -41,15 +41,15 @@ reader.loadData().then(() => {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:vtk⟩
+⟨fim:fim:vtk⟩
 data: medical_volume
 rendering: ray_casting
 interaction: slice_planes
 colormap: jet
-⟨/npl:fim:vtk⟩
+⟨/fim:fim:vtk⟩
 ```
 
 ## Key Features

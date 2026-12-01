@@ -7,7 +7,7 @@ RSS 2.0, [Atom](https://datatracker.ietf.org/doc/html/rfc4287), and [JSON Feed](
 ```xml
 <!-- RSS 2.0 -->
 <rss version="2.0"><channel>
-  <title>Noizu Engineering</title>
+  <title>Acme Engineering</title>
   <link>https://example.com</link>
   <description>Systems and platform notes</description>
   <item>
@@ -21,7 +21,7 @@ RSS 2.0, [Atom](https://datatracker.ietf.org/doc/html/rfc4287), and [JSON Feed](
 ```
 ```json
 { "version": "https://jsonfeed.org/version/1.1",
-  "title": "Noizu Engineering",
+  "title": "Acme Engineering",
   "home_page_url": "https://example.com",
   "feed_url": "https://example.com/feed.json",
   "items": [{ "id": "https://example.com/rate-limiting",
@@ -57,8 +57,8 @@ RSS 2.0, [Atom](https://datatracker.ietf.org/doc/html/rfc4287), and [JSON Feed](
 - Automated cross-posting and content-digest pipelines
 - Discovery-stage funnel distribution from an owned site
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜feed-emit|rss|FIM@1.0⌝
 format: rss2 | atom | json-feed
 builder: feedgen | feed | ssg-builtin
@@ -67,4 +67,4 @@ extensions: [podcast-itunes]
 ⌞feed-emit⌟
 ```
 
-NPL agents emit RSS/Atom/JSON Feed to syndicate published content and to power podcast and cross-posting automations.
+FIM agents emit RSS/Atom/JSON Feed to syndicate published content and to power podcast and cross-posting automations.

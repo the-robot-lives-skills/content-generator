@@ -58,7 +58,7 @@ doc.save('document.pdf');
 - Basic invoices, receipts, certificates
 - When server-side generation isn't an option
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 format: pdf
 engine: jspdf

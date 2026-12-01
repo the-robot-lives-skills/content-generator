@@ -1,6 +1,6 @@
-# NPL-FIM Python Code Generation: Quality Assessment Guide
+# FIM Python Code Generation: Quality Assessment Guide
 
-> **Focus**: Production-ready Python code evaluation framework for NPL Fill-In-the-Middle operations
+> **Focus**: Production-ready Python code evaluation framework for Fill-In-the-Middle operations
 > **Requirements**: Python ≥3.8, comprehensive quality assurance
 > **Target**: A-grade implementation with accessibility and documentation excellence
 
@@ -25,7 +25,7 @@
 
 ## Executive Overview
 
-This guide trains NPL-FIM to systematically evaluate Python code quality through the **SCOPE Framework™**: **S**yntax, **C**ontext, **O**ptimization, **P**atterns, **E**valuation. Each assessment produces actionable quality scores and specific improvement recommendations.
+This guide trains FIM to systematically evaluate Python code quality through the **SCOPE Framework™**: **S**yntax, **C**ontext, **O**ptimization, **P**atterns, **E**valuation. Each assessment produces actionable quality scores and specific improvement recommendations.
 
 ## Requirements and Dependencies
 
@@ -117,7 +117,7 @@ dataclasses          # Structured data (stdlib Python 3.7+)
 
 ### Data Processing Template
 ```python
-# NPL-FIM Context: High-quality data processing function
+# FIM Context: High-quality data processing function
 def process_dataset(
     data: pd.DataFrame,
     config: ProcessingConfig,
@@ -167,7 +167,7 @@ def process_dataset(
 
 ### Analysis Class Template
 ```python
-# NPL-FIM Context: Production analysis class structure
+# FIM Context: Production analysis class structure
 class DataAnalyzer:
     """Thread-safe data analyzer with comprehensive validation."""
 
@@ -244,7 +244,7 @@ class DataAnalyzer:
 
 ### Error Handling Template
 ```python
-# NPL-FIM Context: Production error handling pattern
+# FIM Context: Production error handling pattern
 @functools.wraps(func)
 def with_quality_checks(
     func: Callable[..., T]
@@ -484,4 +484,4 @@ class CodeQualityConfig:
 - **[Inclusive Design Principles](https://inclusivedesignprinciples.org/)**: Universal design guidance
 - **[Microsoft Inclusive Design](https://inclusive.microsoft.design/)**: Practical accessibility implementation
 
-This focused guide transforms NPL-FIM from a code generator into a **quality-first Python code architect**, ensuring every generated function meets production standards while maintaining development velocity and accessibility excellence.
+This focused guide transforms FIM from a code generator into a **quality-first Python code architect**, ensuring every generated function meets production standards while maintaining development velocity and accessibility excellence.

@@ -1,7 +1,7 @@
-# WaveDrom Engineering Diagrams - NPL-FIM Implementation Guide
+# WaveDrom Engineering Diagrams - FIM Implementation Guide
 
 ## Overview
-WaveDrom is a powerful JavaScript library for generating SVG-based digital timing diagrams and signal waveforms. This guide provides comprehensive NPL-FIM patterns for creating professional engineering diagrams for hardware design, protocol documentation, and digital system analysis.
+WaveDrom is a powerful JavaScript library for generating SVG-based digital timing diagrams and signal waveforms. This guide provides comprehensive FIM patterns for creating professional engineering diagrams for hardware design, protocol documentation, and digital system analysis.
 
 ## Direct Implementation Templates
 
@@ -682,11 +682,11 @@ function generateVHDLTiming(entity, architecture) {
 }
 ```
 
-### NPL-FIM Specific Patterns
+### FIM Specific Patterns
 
 #### Direct Artifact Generation
 ```javascript
-// NPL-FIM ready function for immediate use
+// FIM ready function for immediate use
 function createEngineeringDiagram(type, signals, options = {}) {
   const baseConfig = {
     signal: signals,
@@ -710,7 +710,7 @@ function createEngineeringDiagram(type, signals, options = {}) {
   }
 }
 
-// Usage for NPL-FIM
+// Usage for FIM
 const diagram = createEngineeringDiagram('protocol', [
   {name: 'clk', wave: 'p.......'},
   {name: 'data', wave: 'x.=.=x..', data: ['A', 'B']}
@@ -721,4 +721,4 @@ const svg = wavedrom.renderWaveForm(0, diagram);
 
 ## Summary
 
-This comprehensive guide provides NPL-FIM with complete patterns for generating WaveDrom engineering diagrams. The templates cover digital timing diagrams, communication protocols, memory interfaces, FPGA designs, and advanced visualization techniques. All examples are production-ready with error handling, optimization strategies, and integration capabilities for professional engineering documentation workflows.
+This comprehensive guide provides FIM with complete patterns for generating WaveDrom engineering diagrams. The templates cover digital timing diagrams, communication protocols, memory interfaces, FPGA designs, and advanced visualization techniques. All examples are production-ready with error handling, optimization strategies, and integration capabilities for professional engineering documentation workflows.

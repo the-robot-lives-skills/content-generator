@@ -1,4 +1,4 @@
-# NPL-FIM: seaborn
+# FIM: seaborn
 📊 Statistical data visualization built on matplotlib
 
 ## Installation
@@ -51,7 +51,7 @@ g.map(sns.histplot, 'sepal_length')
 ## Plot Types
 - Relational: `scatterplot()`, `lineplot()`
 - Distributions: `histplot()`, `kdeplot()`, `ecdfplot()`
-- Categorical: `boxplot()`, `violinplot()`, `swarmplot()`
+- Categorical: `boxplot()`, `violifimot()`, `swarmplot()`
 - Regression: `regplot()`, `lmplot()`
 - Matrix: `heatmap()`, `clustermap()`
 

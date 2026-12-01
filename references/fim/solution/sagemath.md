@@ -91,11 +91,11 @@ q = G("(2,3,4)")
 p * q  # (1,3,2,4)
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```python
-# Import NPL expressions
+# Import FIM expressions
 from sage.all import *
-npl_expr = "∮_C z² dz where C: |z|=1"
-integral = npl_to_sage(npl_expr)
+fim_expr = "∮_C z² dz where C: |z|=1"
+integral = fim_to_sage(fim_expr)
 result = integral.evaluate()  # 0 by Cauchy's theorem
 ```

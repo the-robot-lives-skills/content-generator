@@ -1,4 +1,4 @@
-# NPL-FIM: ipywidgets
+# FIM: ipywidgets
 🎮 Interactive widgets for Jupyter notebooks
 
 ## Installation

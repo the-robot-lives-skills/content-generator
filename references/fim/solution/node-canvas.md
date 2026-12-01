@@ -62,7 +62,7 @@ fs.writeFileSync('./output.png', buffer);
 - PDF report creation with graphics
 - Batch image processing workflows
 
-## NPL-FIM Integration
+## FIM Integration
 - **Rendering Layer**: Direct Canvas API implementation
 - **Processing**: Synchronous server-side operations
 - **Output**: Buffer-based image generation

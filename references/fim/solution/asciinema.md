@@ -43,8 +43,8 @@ agg demo.cast demo.gif        # asciinema gif generator
 - Reproducible install/setup sequences
 - Lightweight animated terminal media for the blog
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜asciinema-cast|asciicast|FIM@1.0⌝
 format: asciicast-v2 (.cast)
 record: asciinema
@@ -54,4 +54,4 @@ output: terminal-demo
 ⌞asciinema-cast⌟
 ```
 
-NPL agents capture CLI workflows as asciicast and convert to player/SVG/GIF when content needs lightweight, reproducible terminal demos.
+FIM agents capture CLI workflows as asciicast and convert to player/SVG/GIF when content needs lightweight, reproducible terminal demos.

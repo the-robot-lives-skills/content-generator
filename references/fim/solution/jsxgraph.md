@@ -72,9 +72,9 @@ board.create('curve', [
 ], {strokeWidth: 2});
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
-// Parse NPL geometric construction
-const construction = npl.parseGeometry("triangle(A,B,C); circumcircle");
+// Parse FIM geometric construction
+const construction = fim.parseGeometry("triangle(A,B,C); circumcircle");
 construction.renderToJSXGraph(board);
 ```

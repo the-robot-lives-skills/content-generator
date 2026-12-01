@@ -1,4 +1,4 @@
-# X3DOM NPL-FIM Solution
+# X3DOM FIM Solution
 
 X3DOM enables declarative 3D content in HTML using X3D scene graph concepts.
 
@@ -33,15 +33,15 @@ X3DOM enables declarative 3D content in HTML using X3D scene graph concepts.
 </x3d>
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:x3dom⟩
+⟨fim:fim:x3dom⟩
 scene: declarative
 models: [box, sphere, mesh]
 lighting: phong
 interaction: examine
-⟨/npl:fim:x3dom⟩
+⟨/fim:fim:x3dom⟩
 ```
 
 ## Key Features

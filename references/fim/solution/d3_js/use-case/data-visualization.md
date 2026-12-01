@@ -1,8 +1,8 @@
-# D3.js Data Visualization - NPL-FIM Use Case
+# D3.js Data Visualization - FIM Use Case
 
 ## Overview
 
-D3.js (Data-Driven Documents) is the premier library for creating sophisticated, interactive data visualizations on the web. It excels at binding data to DOM elements and applying data-driven transformations through SVG, Canvas, and HTML. This NPL-FIM integration provides comprehensive patterns for generating production-ready D3.js visualizations with minimal configuration.
+D3.js (Data-Driven Documents) is the premier library for creating sophisticated, interactive data visualizations on the web. It excels at binding data to DOM elements and applying data-driven transformations through SVG, Canvas, and HTML. This FIM integration provides comprehensive patterns for generating production-ready D3.js visualizations with minimal configuration.
 
 **Key Advantages:**
 - Unparalleled flexibility in visual design
@@ -12,9 +12,9 @@ D3.js (Data-Driven Documents) is the premier library for creating sophisticated,
 - Scalable vector graphics (SVG) support
 - Data transformation and analysis utilities
 
-## NPL-FIM Quick Start Template
+## FIM Quick Start Template
 
-```npl
+```fim
 @fim:d3_js {
   chart_type: "bar_chart" | "line_chart" | "scatter_plot" | "pie_chart" | "area_chart" | "histogram" | "heatmap" | "treemap" | "force_layout" | "geographic_map"
   data_source: "./data/metrics.json" | "api/endpoint" | inline_data
@@ -1624,7 +1624,7 @@ const realTimeChart = new RealTimeChart({
 });
 ```
 
-## NPL-FIM Integration Summary
+## FIM Integration Summary
 
 This comprehensive D3.js data visualization guide provides:
 
@@ -1640,4 +1640,4 @@ This comprehensive D3.js data visualization guide provides:
 ✅ **Troubleshooting**: Comprehensive debugging and error handling
 ✅ **Testing Framework**: Unit tests and visual regression testing
 
-The implementation provides everything needed for NPL-FIM to generate sophisticated D3.js data visualizations without false starts, supporting both simple charts and complex interactive dashboards.
+The implementation provides everything needed for FIM to generate sophisticated D3.js data visualizations without false starts, supporting both simple charts and complex interactive dashboards.

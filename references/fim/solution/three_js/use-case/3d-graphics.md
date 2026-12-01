@@ -1,13 +1,13 @@
-# Three.js 3D Graphics - NPL-FIM Implementation Guide
+# Three.js 3D Graphics - FIM Implementation Guide
 
 ## Overview
 
-Three.js is the premier WebGL library for creating sophisticated 3D graphics and visualizations in web browsers. This comprehensive guide provides complete NPL-FIM integration patterns for immediate artifact generation, covering everything from basic scenes to advanced 3D applications with optimized rendering pipelines, physics simulation, and interactive controls.
+Three.js is the premier WebGL library for creating sophisticated 3D graphics and visualizations in web browsers. This comprehensive guide provides complete FIM integration patterns for immediate artifact generation, covering everything from basic scenes to advanced 3D applications with optimized rendering pipelines, physics simulation, and interactive controls.
 
-## NPL-FIM Direct Unramp Configuration
+## FIM Direct Unramp Configuration
 
 ### Core Scene Templates
-```npl
+```fim
 @fim:three_js_scene {
   type: "basic" | "product_showcase" | "architectural" | "data_viz" | "game" | "vr_ar"
   renderer: {
@@ -41,7 +41,7 @@ Three.js is the premier WebGL library for creating sophisticated 3D graphics and
 ```
 
 ### Material System Configuration
-```npl
+```fim
 @fim:three_js_materials {
   pbr_workflow: {
     base_color: "#ffffff" | "texture_url"
@@ -1538,9 +1538,9 @@ class CollaborativeScene {
 }
 ```
 
-## NPL-FIM Tool-Specific Advantages
+## FIM Tool-Specific Advantages
 
-### Three.js Strengths for NPL-FIM
+### Three.js Strengths for FIM
 1. **Comprehensive WebGL Abstraction**: Complete high-level API for complex 3D graphics
 2. **Rich Ecosystem**: Extensive collection of loaders, controls, and post-processing effects
 3. **Performance Optimization**: Built-in frustum culling, level-of-detail, and batching
@@ -1557,7 +1557,7 @@ class CollaborativeScene {
 4. **Memory Management**: Requires careful disposal of resources to prevent leaks
 5. **WebGL Dependency**: Limited by browser WebGL support and hardware capabilities
 
-### Best Practices for NPL-FIM Integration
+### Best Practices for FIM Integration
 1. **Modular Loading**: Load Three.js modules only as needed
 2. **Performance Presets**: Provide device-appropriate configuration templates
 3. **Progressive Enhancement**: Start with basic features and add complexity
@@ -1593,4 +1593,4 @@ class CollaborativeScene {
 - [ ] Loading states and progress indicators
 - [ ] Production build optimization and asset compression
 
-This comprehensive guide provides everything needed for NPL-FIM to generate sophisticated Three.js 3D graphics applications without false starts, covering all essential components from basic setup to advanced features like VR integration and real-time collaboration.
+This comprehensive guide provides everything needed for FIM to generate sophisticated Three.js 3D graphics applications without false starts, covering all essential components from basic setup to advanced features like VR integration and real-time collaboration.

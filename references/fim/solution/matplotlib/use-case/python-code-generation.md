@@ -451,7 +451,7 @@ class MatplotlibChartGenerator:
         values = data['values']
         positions = data.get('positions', range(1, len(values) + 1))
 
-        parts = ax.violinplot(values,
+        parts = ax.violifimot(values,
                              positions=positions,
                              showmeans=config.get('show_means', True),
                              showmedians=config.get('show_medians', True))
@@ -1368,4 +1368,4 @@ def monitor_memory_usage():
 4. **Cross-Platform**: Verify output across different operating systems
 5. **Version Control**: Track chart configurations and templates
 
-This comprehensive implementation provides everything needed for NPL-FIM to generate sophisticated Matplotlib charts programmatically, with complete examples, configuration options, troubleshooting guidance, and production-ready patterns.
+This comprehensive implementation provides everything needed for FIM to generate sophisticated Matplotlib charts programmatically, with complete examples, configuration options, troubleshooting guidance, and production-ready patterns.

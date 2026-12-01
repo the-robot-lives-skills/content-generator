@@ -1,11 +1,11 @@
 # Geospatial Mapping
-Generate maps, GIS visualizations, spatial analysis, and geographic data representations using NPL-FIM.
+Generate maps, GIS visualizations, spatial analysis, and geographic data representations using FIM.
 [Documentation](https://leafletjs.com/reference.html)
 
 ## WWHW
 **What:** Create interactive maps, spatial visualizations, and geographic data analysis
 **Why:** Visualize geographic patterns, analyze spatial relationships, and communicate location-based insights
-**How:** Use Leaflet, D3.js, QGIS expressions, or GeoJSON through NPL-FIM
+**How:** Use Leaflet, D3.js, QGIS expressions, or GeoJSON through FIM
 **When:** Data analysis, urban planning, environmental studies, or location-based applications
 
 ## When to Use

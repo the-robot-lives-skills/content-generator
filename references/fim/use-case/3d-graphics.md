@@ -5,7 +5,7 @@ WebGL scenes, 3D data visualization, and volumetric rendering.
 ## WWHW
 **What**: Creating interactive 3D scenes, volumetric visualizations, and immersive graphics experiences.
 **Why**: Represent complex spatial data, create engaging user experiences, and visualize 3D concepts.
-**How**: Using WebGL APIs or 3D libraries with NPL-FIM for data-driven spatial content generation.
+**How**: Using WebGL APIs or 3D libraries with FIM for data-driven spatial content generation.
 **When**: Scientific visualization, CAD previews, gaming interfaces, architectural walkthroughs.
 
 ## When to Use
@@ -20,7 +20,7 @@ WebGL scenes, 3D data visualization, and volumetric rendering.
 
 ## Quick Example
 ```pseudocode
-// Conceptual 3D scene with NPL-FIM data integration
+// Conceptual 3D scene with FIM data integration
 Scene scene = create_3d_scene()
 Camera camera = create_perspective_camera(fov: 75, aspect_ratio: viewport)
 Renderer renderer = create_webgl_renderer()

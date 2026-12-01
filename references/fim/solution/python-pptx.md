@@ -49,8 +49,8 @@ prs.save("deck.pptx")
 - Templated client/sales decks at scale
 - Hand-off presentations the recipient will edit in PowerPoint
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜pptx-author|pptx|FIM@1.0⌝
 format: pptx
 builder: python-pptx
@@ -60,4 +60,4 @@ output: editable-powerpoint
 ⌞pptx-author⌟
 ```
 
-NPL agents author PPTX with python-pptx when the deck must be native and editable; they fall back to Marp/Pandoc for quick Markdown-driven decks.
+FIM agents author PPTX with python-pptx when the deck must be native and editable; they fall back to Marp/Pandoc for quick Markdown-driven decks.

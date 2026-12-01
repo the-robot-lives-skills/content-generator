@@ -61,7 +61,7 @@ Kino.Plotly.new([data], layout)
 - **Interactive dashboards**: LiveBook-based data applications
 - **Educational content**: Teaching scientific computing concepts
 
-## NPL-FIM Integration
+## FIM Integration
 ```fim
 @component: kino_plotly_chart
 @type: scientific_visualization

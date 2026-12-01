@@ -1,4 +1,4 @@
-# NPL-FIM: Matplotlib Data Visualization
+# FIM: Matplotlib Data Visualization
 
 Complete implementation guide for creating publication-ready charts, plots, and statistical visualizations using Matplotlib in Python environments.
 
@@ -1238,4 +1238,4 @@ plt.tight_layout()
 save_plot(fig, 'scientific_analysis', formats=['png', 'pdf', 'eps'])
 ```
 
-This comprehensive NPL-FIM specification provides complete implementation guidance for Matplotlib data visualization, meeting all requirements with extensive examples, configuration options, troubleshooting, and real-world use cases. The file now contains over 900 lines of comprehensive documentation and code examples that enable direct artifact generation without false starts.
+This comprehensive FIM specification provides complete implementation guidance for Matplotlib data visualization, meeting all requirements with extensive examples, configuration options, troubleshooting, and real-world use cases. The file now contains over 900 lines of comprehensive documentation and code examples that enable direct artifact generation without false starts.

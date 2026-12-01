@@ -67,7 +67,7 @@ MEI is an XML-based format for encoding music notation with rich scholarly metad
 - Historical music archives
 - Academic publishing platforms
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 fim_type: music_notation
 fim_format: mei_xml

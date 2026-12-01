@@ -56,10 +56,10 @@ Kino.DataTable.new([%{algo: "token", burst: true}])
 - Runnable Elixir/Phoenix/OTP tutorials and explainers
 - Reproducible BEAM data-processing and analysis write-ups
 - Interactive docs deployed as Livebook apps
-- Companion notebooks for Elixir portfolio projects (NoizuPromptLingo, etc.)
+- Companion notebooks for Elixir portfolio projects (example language repos, etc.)
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜livebook-author|livemd|FIM@1.0⌝
 format: livemd (live-markdown)
 deps: Mix.install
@@ -68,4 +68,4 @@ deploy: livebook-app | html-export
 ⌞livebook-author⌟
 ```
 
-NPL agents author `.livemd` when the runnable content targets the Elixir/BEAM ecosystem, composing Kino smart cells for interactivity.
+FIM agents author `.livemd` when the runnable content targets the Elixir/BEAM ecosystem, composing Kino smart cells for interactivity.

@@ -1,6 +1,6 @@
-# NPL-FIM: Panel
+# FIM: Panel
 🎛️ **Interactive dashboards and web applications framework**
-*Version Compatibility: Panel 1.3.x+ | Python 3.8+ | NPL-FIM Standard*
+*Version Compatibility: Panel 1.3.x+ | Python 3.8+ | FIM Standard*
 
 Panel is HoloViz's high-level app and dashboarding solution, built on top of Bokeh, that makes it easy to build powerful interactive web apps and dashboards by connecting user-defined widgets to plots, images, tables, or text.
 
@@ -932,11 +932,11 @@ def test_app_endpoints():
         assert "text/html" in response.headers["content-type"]
 ```
 
-## NPL-FIM Integration Patterns
+## FIM Integration Patterns
 
 ### Interactive Dashboard Generation
 ```python
-# NPL-FIM Pattern: Real-time Dashboard
+# FIM Pattern: Real-time Dashboard
 """
 ⟪dashboard_type⟫ = realtime_monitoring
 ⟪data_source⟫ = sensor_data | api_endpoint | database_query
@@ -980,7 +980,7 @@ def create_monitoring_dashboard(data_source, charts, update_rate, controls):
 
 ### Multi-user Collaborative Dashboards
 ```python
-# NPL-FIM Pattern: Collaborative Analysis
+# FIM Pattern: Collaborative Analysis
 """
 ⟪user_roles⟫ = analyst | manager | viewer
 ⟪collaboration_mode⟫ = shared_view | personal_workspace | team_discussion
@@ -1136,4 +1136,4 @@ pip install structlog
 4. **Performance**: Optimize for fast loading and smooth interactions
 5. **Help System**: Include contextual help and documentation for users
 
-This comprehensive Panel solution document provides NPL-FIM with detailed technical specifications, practical examples, and best practices for generating high-quality interactive dashboard applications. The expanded content covers all aspects from basic usage to enterprise deployment, ensuring successful Panel-based artifact generation.
+This comprehensive Panel solution document provides FIM with detailed technical specifications, practical examples, and best practices for generating high-quality interactive dashboard applications. The expanded content covers all aspects from basic usage to enterprise deployment, ensuring successful Panel-based artifact generation.

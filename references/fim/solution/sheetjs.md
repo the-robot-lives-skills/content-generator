@@ -51,7 +51,7 @@ XLSX.writeFile(newWorkbook, 'output.xlsx');
 - Generating reports from JSON/database data
 - Client-side Excel file generation
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 name: sheetjs
 category: data-processing
@@ -60,8 +60,8 @@ complexity: medium
 dependencies: [xlsx]
 ```
 
-### NPL Usage Pattern
-```npl
+### FIM Usage Pattern
+```fim
 ⟪excel-processor⟫:
   solution: sheetjs
   operations: [read, write, convert]

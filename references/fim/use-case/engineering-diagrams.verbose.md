@@ -1,4 +1,4 @@
-# Engineering Diagrams - NPL-FIM Production Guide
+# Engineering Diagrams - FIM Production Guide
 
 ## IMMEDIATE START → Complete Implementation Framework
 

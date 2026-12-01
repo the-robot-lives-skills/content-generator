@@ -74,10 +74,10 @@ view.interval({
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
-// Render NPL 3D expression
-const expr = npl.parse3D("z = x² + y²");
+// Render FIM 3D expression
+const expr = fim.parse3D("z = x² + y²");
 const mathboxConfig = expr.toMathBox();
 view.area(mathboxConfig).surface();
 ```

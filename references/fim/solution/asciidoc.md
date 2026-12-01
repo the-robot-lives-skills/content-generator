@@ -87,9 +87,9 @@ asciidoctor-pdf document.adoc
 - Projects needing multiple output formats
 - Documentation with extensive code examples
 
-## NPL-FIM Integration
+## FIM Integration
 AsciiDoc processing available through:
 - Direct Asciidoctor invocation for conversion
 - Pandoc integration for format conversion
-- Custom NPL processors for AsciiDoc-to-HTML rendering
+- Custom FIM processors for AsciiDoc-to-HTML rendering
 - Template-based documentation generation with AsciiDoc output

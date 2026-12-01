@@ -83,10 +83,10 @@ calculator.observeEvent('change', function() {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
-// Convert NPL to Desmos
-const nplExpr = "f(x) = x² - 4; zeros: f(x) = 0";
-const desmos = nplToDesmos(nplExpr);
+// Convert FIM to Desmos
+const fimExpr = "f(x) = x² - 4; zeros: f(x) = 0";
+const desmos = fimToDesmos(fimExpr);
 desmos.forEach(expr => calculator.setExpression(expr));
 ```

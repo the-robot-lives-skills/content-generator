@@ -71,9 +71,9 @@ Kino.DataTable.new(large_dataset, keys: [:id, :value])
 - **Report Generation**: Interactive tables in LiveBook reports
 - **Educational Content**: Teaching data analysis concepts
 
-## NPL-FIM Integration
+## FIM Integration
 
-```npl
+```fim
 ⟪kino-datatable-fim⟫
 ↦ context: LiveBook tabular data display
 ↦ input: data structures (maps, tuples, structs)

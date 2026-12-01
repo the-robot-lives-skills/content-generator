@@ -1,7 +1,7 @@
-# NPL-FIM: pandas-plotting
+# FIM: pandas-plotting
 🐼 Built-in plotting functionality in pandas DataFrames for rapid data visualization
 
-⌜npl-fim|solution|pandas-plotting@2.2.3⌝
+⌜fim|solution|pandas-plotting@2.2.3⌝
 
 ## Overview
 Pandas provides a comprehensive plotting interface built on matplotlib that enables direct visualization of DataFrame and Series data with minimal code. The `.plot()` accessor offers immediate access to various chart types, statistical plots, and customization options, making it ideal for exploratory data analysis and quick visualization generation.
@@ -768,13 +768,13 @@ config.apply()
 df['revenue'].plot(**config.get_plot_kwargs())
 ```
 
-## NPL-FIM Integration Patterns
+## FIM Integration Patterns
 
 ### Data Visualization Workflows
 ```python
-# NPL-FIM pattern for exploratory data analysis
-def npl_fim_eda_pipeline(data):
-    """NPL-FIM pattern for comprehensive EDA visualization."""
+# FIM pattern for exploratory data analysis
+def fim_eda_pipeline(data):
+    """FIM pattern for comprehensive EDA visualization."""
 
     # 1. Data overview
     print("=== Data Overview ===")
@@ -820,14 +820,14 @@ def npl_fim_eda_pipeline(data):
         plt.tight_layout()
         plt.show()
 
-# Apply NPL-FIM pattern
-npl_fim_eda_pipeline(df)
+# Apply FIM pattern
+fim_eda_pipeline(df)
 ```
 
 ### Template-Based Visualization
 ```python
-# NPL-FIM visualization templates
-class NPLFIMPlotTemplates:
+# FIM visualization templates
+class FIMPlotTemplates:
     @staticmethod
     def financial_performance(data, revenue_col='revenue', cost_col='costs'):
         """Standard financial performance visualization."""
@@ -870,7 +870,7 @@ class NPLFIMPlotTemplates:
         categories = data[category_col].unique()
         violin_data = [data[data[category_col] == cat][value_col].values
                       for cat in categories]
-        axes[1,0].violinplot(violin_data)
+        axes[1,0].violifimot(violin_data)
         axes[1,0].set_xticks(range(1, len(categories) + 1))
         axes[1,0].set_xticklabels(categories)
         axes[1,0].set_title(f'{value_col} Distribution by {category_col}')
@@ -884,8 +884,8 @@ class NPLFIMPlotTemplates:
         return fig
 
 # Usage
-financial_fig = NPLFIMPlotTemplates.financial_performance(df)
-categorical_fig = NPLFIMPlotTemplates.categorical_analysis(df, 'profit', 'category')
+financial_fig = FIMPlotTemplates.financial_performance(df)
+categorical_fig = FIMPlotTemplates.categorical_analysis(df, 'profit', 'category')
 plt.show()
 ```
 
@@ -998,7 +998,7 @@ def explore_dataset(df):
 explore_dataset(df)
 ```
 
-This comprehensive enhancement transforms the pandas-plotting.md file from a basic 77-line document to a thorough 500+ line resource that meets NPL-FIM solution standards. The file now includes:
+This comprehensive enhancement transforms the pandas-plotting.md file from a basic 77-line document to a thorough 500+ line resource that meets FIM solution standards. The file now includes:
 
 1. **Official documentation links** and comprehensive references
 2. **Detailed strengths and limitations** analysis
@@ -1006,9 +1006,9 @@ This comprehensive enhancement transforms the pandas-plotting.md file from a bas
 4. **License and pricing** information (open source)
 5. **Extensive code examples** covering all major plotting functionality
 6. **Performance optimization** techniques
-7. **NPL-FIM integration patterns** for structured workflows
+7. **FIM integration patterns** for structured workflows
 8. **Best practices** and common patterns
 9. **Error handling** and debugging guidance
 10. **Advanced techniques** for complex visualizations
 
-The enhanced file provides NPL-FIM with comprehensive guidance for generating pandas visualization artifacts across all common use cases and complexity levels.
+The enhanced file provides FIM with comprehensive guidance for generating pandas visualization artifacts across all common use cases and complexity levels.

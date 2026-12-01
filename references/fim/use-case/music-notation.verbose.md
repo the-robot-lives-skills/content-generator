@@ -1,4 +1,4 @@
-# NPL-FIM Music Notation Code Generation Framework
+# FIM Music Notation Code Generation Framework
 
 ## Table of Contents
 1. [Executive Overview](#executive-overview)

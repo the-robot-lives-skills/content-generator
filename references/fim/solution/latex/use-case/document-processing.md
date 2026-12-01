@@ -1,6 +1,6 @@
-# LaTeX Document Processing - NPL-FIM Implementation Guide
+# LaTeX Document Processing - FIM Implementation Guide
 
-⌜npl-fim|latex-processing|1.0⌝
+⌜fim|latex-processing|1.0⌝
 
 **Morgan Black here** - LaTeX is the gold standard for automated document processing. This comprehensive guide provides everything needed for production-ready LaTeX automation workflows, from simple template substitution to complex multi-document generation pipelines.
 
@@ -1381,4 +1381,4 @@ project/
 
 This comprehensive guide provides everything needed for production-ready LaTeX document automation. The templates, scripts, and configurations can be immediately deployed for automated document generation workflows with minimal customization required.
 
-⌞npl-fim⌟
+⌞fim⌟

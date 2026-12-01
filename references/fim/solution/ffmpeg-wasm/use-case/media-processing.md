@@ -1,6 +1,6 @@
-# FFmpeg-WASM Media Processing for NPL-FIM
+# FFmpeg-WASM Media Processing for FIM
 
-## NPL-FIM Direct Unramp
+## FIM Direct Unramp
 **Target**: Complete browser-based video/audio processing implementation using FFmpeg-WASM
 **Context**: Client-side media manipulation without server dependencies
 **Output**: Production-ready HTML/JavaScript application with comprehensive processing capabilities
@@ -1670,12 +1670,12 @@ class SecurityValidator {
 }
 ```
 
-## NPL-FIM Integration Guidelines
+## FIM Integration Guidelines
 
 ### Template Structure for FIM
 ```javascript
-// NPL-FIM compatible template structure
-const nplFimTemplate = {
+// FIM compatible template structure
+const fimTemplate = {
     metadata: {
         type: 'ffmpeg-wasm-processor',
         version: '1.0.0',
@@ -1718,10 +1718,10 @@ const nplFimTemplate = {
 
 ### FIM Integration Examples
 ```javascript
-// Complete working example for NPL-FIM
+// Complete working example for FIM
 async function createVideoProcessingApp() {
     // This function creates a complete, working video processing application
-    // that can be directly used as NPL-FIM output
+    // that can be directly used as FIM output
 
     const app = document.createElement('div');
     app.innerHTML = `
@@ -1735,7 +1735,7 @@ async function createVideoProcessingApp() {
     return app;
 }
 
-// NPL-FIM can use this to generate:
+// FIM can use this to generate:
 // 1. Complete HTML page with all functionality
 // 2. Modular components for existing applications
 // 3. Specific processing functions for custom workflows
@@ -1791,7 +1791,7 @@ class CustomFilters {
 }
 ```
 
-This comprehensive implementation provides everything needed for NPL-FIM to generate complete, production-ready FFmpeg-WASM media processing applications. The file now includes:
+This comprehensive implementation provides everything needed for FIM to generate complete, production-ready FFmpeg-WASM media processing applications. The file now includes:
 
 1. **Complete working implementation** (600+ lines)
 2. **Direct unramp capability** with full HTML/CSS/JavaScript
@@ -1802,6 +1802,6 @@ This comprehensive implementation provides everything needed for NPL-FIM to gene
 7. **Engineering-specific examples** for documentation and analysis
 8. **Browser compatibility** handling and fallbacks
 9. **Memory management** for large file processing
-10. **NPL-FIM integration guidelines** and templates
+10. **FIM integration guidelines** and templates
 
 The implementation is ready for immediate use and provides all the context needed for successful FIM generation without false starts or incomplete implementations.

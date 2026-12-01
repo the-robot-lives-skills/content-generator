@@ -5,7 +5,7 @@ Generative art, procedural graphics, and dynamic visual experiences.
 ## WWHW
 **What**: Creating dynamic, animated graphics through code including generative art and motion graphics.
 **Why**: Produce unique visual experiences, explore algorithmic creativity, and create engaging interfaces.
-**How**: Using canvas frameworks, WebGL, or SVG with NPL-FIM for data-responsive creative coding.
+**How**: Using canvas frameworks, WebGL, or SVG with FIM for data-responsive creative coding.
 **When**: Digital art projects, interactive installations, UI animations, creative data visualization.
 
 ## When to Use
@@ -20,7 +20,7 @@ Generative art, procedural graphics, and dynamic visual experiences.
 
 ## Quick Example
 ```pseudocode
-// Conceptual generative animation with NPL-FIM
+// Conceptual generative animation with FIM
 initialize_canvas(width: 800, height: 600)
 
 animation_loop:
@@ -32,5 +32,5 @@ animation_loop:
         color = map_data_to_hue(particle.value)
         draw_element(position, color, opacity: 0.7)
 
-    // NPL-FIM responds to data changes
+    // FIM responds to data changes
     on_data_update: refresh_particles(new_data)

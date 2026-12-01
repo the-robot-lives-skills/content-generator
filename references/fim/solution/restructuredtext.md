@@ -65,9 +65,9 @@ RST powers Sphinx documentation generator, providing:
 - Scientific and mathematical documentation
 - Documentation requiring multiple output formats
 
-## NPL-FIM Integration
+## FIM Integration
 ```typescript
-// NPL-FIM restructuredtext handler
+// FIM restructuredtext handler
 fim.register('restructuredtext', {
   extensions: ['.rst', '.rest'],
   processor: 'docutils',
@@ -76,4 +76,4 @@ fim.register('restructuredtext', {
 });
 ```
 
-NPL agents can leverage RST's extensibility through custom directives for structured documentation generation with semantic markup preservation.
+FIM agents can leverage RST's extensibility through custom directives for structured documentation generation with semantic markup preservation.

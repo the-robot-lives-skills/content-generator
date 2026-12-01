@@ -29,7 +29,7 @@ Resolve media-generation capability **once**, at loop start, in this order:
 | Priority | Tool | Detection | Notes |
 |---|---|---|---|
 | 1 | `generate-media-prompt` CLI | `command -v generate-media-prompt` | Primary engine (Rust CLI, `Portfolio/Utilities/source/media-tool`). Full provider matrix, variants (`-n`), `--refine`, eval loop, `lab` web UI. |
-| 2 | npl-mcp media tool | ToolSearch "media" against the tobor MCP | **Spec-only today** — if no live media-generation tool is returned, treat as absent. Do not block the loop on it. When it ships, slot it here with `.media.prompt` payloads passed via the prompt-store. |
+| 2 | MCP media tool | ToolSearch "media" against the available MCP servers | **Spec-only today** — if no live media-generation tool is returned, treat as absent. Do not block the loop on it. When it ships, slot it here with `.media.prompt` payloads passed via the prompt-store. |
 | 3 | Inline fallback | — | Hand-built SVG/HTML mockup artifacts (main-thread design tooling). Fewer styles, slower, no photorealism. **Disclose the downgrade to the user** before proceeding. |
 
 If none are available and the user does not accept the fallback, stop at Phase 1 and
@@ -161,7 +161,7 @@ plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana /
 `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan + prompts** →
 generate → agent critique + user feedback loop → proceed only with the
 user-selected direction. Tool detection: `generate-media-prompt` CLI first,
-npl-mcp media tool when live, inline SVG/HTML fallback with disclosed downgrade.
+MCP media tool when live, inline SVG/HTML fallback with disclosed downgrade.
 
 This skill's mockups: <row from per-skill matrix>.
 Gate trigger: <row>.

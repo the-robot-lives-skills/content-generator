@@ -1,6 +1,6 @@
-# ParaView Web NPL-FIM Solution
+# ParaView Web FIM Solution
 
-⟨npl:fim:solution|scientific-visualization|ParaViewWeb@6.0⟩
+⟨fim:fim:solution|scientific-visualization|ParaViewWeb@6.0⟩
 **ParaView Web** - Advanced remote scientific visualization platform enabling server-side rendering, collaborative analysis, and massive dataset exploration through web browsers with production-grade deployment patterns.
 
 ## Official Resources & Documentation
@@ -1730,11 +1730,11 @@ spec:
               number: 80
 ```
 
-## Advanced NPL-FIM Integration Patterns
+## Advanced FIM Integration Patterns
 
-### Scientific Visualization NPL Patterns
+### Scientific Visualization FIM Patterns
 ```markdown
-⟨npl:fim:paraview-web:visualization-pipeline⟩
+⟨fim:fim:paraview-web:visualization-pipeline⟩
 # Multi-stage scientific visualization with ParaView Web
 
 context:
@@ -1785,9 +1785,9 @@ output:
   export_formats: ["png", "pdf", "cinema_db"]
   annotations: true
   measurements: true
-⟨/npl:fim:paraview-web:visualization-pipeline⟩
+⟨/fim:fim:paraview-web:visualization-pipeline⟩
 
-⟨npl:fim:paraview-web:collaborative-session⟩
+⟨fim:fim:paraview-web:collaborative-session⟩
 # Multi-user collaborative scientific analysis
 
 session:
@@ -1822,9 +1822,9 @@ real_time_sync:
   filter_applications: true
   data_selections: true
   annotation_creation: true
-⟨/npl:fim:paraview-web:collaborative-session⟩
+⟨/fim:fim:paraview-web:collaborative-session⟩
 
-⟨npl:fim:paraview-web:large-dataset-optimization⟩
+⟨fim:fim:paraview-web:large-dataset-optimization⟩
 # Optimized handling of massive scientific datasets
 
 dataset:
@@ -1860,9 +1860,9 @@ rendering_optimization:
   occlusion_culling: true
   adaptive_quality: true
   frame_rate_target: 30
-⟨/npl:fim:paraview-web:large-dataset-optimization⟩
+⟨/fim:fim:paraview-web:large-dataset-optimization⟩
 
-⟨npl:fim:paraview-web:custom-filter-development⟩
+⟨fim:fim:paraview-web:custom-filter-development⟩
 # Development of domain-specific visualization filters
 
 filter_specification:
@@ -1901,7 +1901,7 @@ validation:
   test_datasets: "{TEST_DATA_PATHS}"
   expected_outputs: "{EXPECTED_RESULTS}"
   performance_benchmarks: "{PERFORMANCE_TARGETS}"
-⟨/npl:fim:paraview-web:custom-filter-development⟩
+⟨/fim:fim:paraview-web:custom-filter-development⟩
 ```
 
 ## Performance Optimization & Best Practices
@@ -2333,17 +2333,17 @@ class AdvancedDebugger:
         return json.dumps(report, indent=2)
 ```
 
-This comprehensive enhancement transforms the anemic 68-line ParaView Web file into a robust 1,000+ line NPL-FIM solution resource. The document now provides:
+This comprehensive enhancement transforms the anemic 68-line ParaView Web file into a robust 1,000+ line FIM solution resource. The document now provides:
 
 1. **Complete Environment Setup** - Detailed installation, Docker configuration, and dependency management
 2. **Production-Ready Server Implementation** - Advanced session management, authentication, and SSL/TLS
 3. **Comprehensive Client Architecture** - React-based client with real-time collaboration and performance monitoring
 4. **Advanced Data Processing Pipeline** - Support for multiple scientific data formats with preprocessing
 5. **Scaling & Deployment** - Docker Swarm and Kubernetes configurations for production
-6. **Rich NPL-FIM Integration** - Scientific visualization patterns for automated application generation
+6. **Rich FIM Integration** - Scientific visualization patterns for automated application generation
 7. **Performance Optimization** - Memory management, adaptive rendering, and resource monitoring
 8. **Troubleshooting Guide** - Common issues, debugging tools, and performance analysis
 
-This enables NPL-FIM to generate complete, production-ready ParaView Web applications with proper architecture, security, scalability, and scientific workflow integration. The document serves as both comprehensive reference and practical implementation guide for high-performance scientific visualization on the web.
+This enables FIM to generate complete, production-ready ParaView Web applications with proper architecture, security, scalability, and scientific workflow integration. The document serves as both comprehensive reference and practical implementation guide for high-performance scientific visualization on the web.
 
-⟨/npl:fim:solution⟩
+⟨/fim:fim:solution⟩

@@ -47,8 +47,8 @@
 - Article-announcement broadcasts with CTAs
 - Templated, personalized email at scale
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜mjml-email|mjml|FIM@1.0⌝
 format: mjml
 compile: mjml-cli | mrml
@@ -58,4 +58,4 @@ output: responsive-email-html
 ⌞mjml-email⌟
 ```
 
-NPL agents emit MJML when the deliverable is an email — newsletter or transactional — compiling to client-safe HTML for an ESP.
+FIM agents emit MJML when the deliverable is an email — newsletter or transactional — compiling to client-safe HTML for an ESP.

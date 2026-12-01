@@ -1,4 +1,4 @@
-# Highcharts NPL-FIM Solution
+# Highcharts FIM Solution
 
 Highcharts provides commercial-grade interactive charts with extensive customization and export capabilities.
 
@@ -34,15 +34,15 @@ Highcharts.chart('container', {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:highcharts⟩
+⟨fim:fim:highcharts⟩
 type: stock-chart
 data: financial_series
 indicators: [sma, ema, rsi]
 export: [pdf, svg, png]
-⟨/npl:fim:highcharts⟩
+⟨/fim:fim:highcharts⟩
 ```
 
 ## Key Features

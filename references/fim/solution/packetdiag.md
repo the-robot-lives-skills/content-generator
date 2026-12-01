@@ -613,11 +613,11 @@ for diag in $(find . -name "*.diag"); do
 done
 ```
 
-## Advanced NPL-FIM Integration Patterns
+## Advanced FIM Integration Patterns
 
 ### Protocol Visualization Templates
-```npl
-⟪NPL-FIM Protocol Template⟫
+```fim
+⟪FIM Protocol Template⟫
 packetdiag {
   // Dynamic protocol specification
   protocol: {{protocol_name}}
@@ -650,8 +650,8 @@ packetdiag {
 ```
 
 ### Multi-Protocol Comparison
-```npl
-⟪NPL-FIM Comparison Template⟫
+```fim
+⟪FIM Comparison Template⟫
 {{#each protocols}}
 packetdiag {
   title = "{{protocol_name}} Header Format"
@@ -668,8 +668,8 @@ packetdiag {
 ```
 
 ### Layer-Aware Protocol Stacks
-```npl
-⟪NPL-FIM Stack Visualization⟫
+```fim
+⟪FIM Stack Visualization⟫
 {{#protocol_stack}}
   {{#layer_2}}
   packetdiag {
@@ -695,8 +695,8 @@ packetdiag {
 ```
 
 ### Security-Focused Protocol Analysis
-```npl
-⟪NPL-FIM Security Template⟫
+```fim
+⟪FIM Security Template⟫
 packetdiag {
   // Highlight security-relevant fields
   {{#each security_fields}}
@@ -715,8 +715,8 @@ packetdiag {
 ```
 
 ### Performance Analysis Integration
-```npl
-⟪NPL-FIM Performance Template⟫
+```fim
+⟪FIM Performance Template⟫
 packetdiag {
   // Performance-critical field highlighting
   {{#each fields}}
@@ -735,8 +735,8 @@ packetdiag {
 ```
 
 ### Documentation Workflow Integration
-```npl
-⟪NPL-FIM Documentation Pipeline⟫
+```fim
+⟪FIM Documentation Pipeline⟫
 
 // 1. Protocol specification extraction
 {{protocol_spec | extract_fields | validate_ranges}}
@@ -772,8 +772,8 @@ export_to: {{system_name}} {
 ```
 
 ### Interactive Protocol Explorer
-```npl
-⟪NPL-FIM Interactive Template⟫
+```fim
+⟪FIM Interactive Template⟫
 protocol_explorer {
   base_diagram: packetdiag {
     {{>base_protocol_template}}
@@ -809,8 +809,8 @@ protocol_explorer {
 ```
 
 ### Testing and Validation Integration
-```npl
-⟪NPL-FIM Testing Template⟫
+```fim
+⟪FIM Testing Template⟫
 protocol_test_suite {
   base_protocol: {{protocol_name}}
 
@@ -850,8 +850,8 @@ protocol_test_suite {
 ```
 
 ### Educational Progression Templates
-```npl
-⟪NPL-FIM Educational Template⟫
+```fim
+⟪FIM Educational Template⟫
 learning_progression {
   // Basic introduction
   level_1: {
@@ -898,17 +898,17 @@ learning_progression {
 }
 ```
 
-## NPL-FIM Usage Examples
+## FIM Usage Examples
 
 ### Basic Protocol Documentation
 ```bash
 # Generate protocol family documentation
-npl-fim generate --template=protocol-family \
+fim generate --template=protocol-family \
   --input=tcp-udp-spec.yaml \
   --output=transport-protocols/
 
 # Create interactive protocol explorer
-npl-fim interactive --protocol=tcp \
+fim interactive --protocol=tcp \
   --layers=2,3,4 \
   --output=tcp-explorer.html
 ```
@@ -916,12 +916,12 @@ npl-fim interactive --protocol=tcp \
 ### Batch Protocol Analysis
 ```bash
 # Analyze all protocols in specification directory
-npl-fim batch-analyze --input=specs/ \
+fim batch-analyze --input=specs/ \
   --template=security-analysis \
   --output=security-report/
 
 # Generate comparison matrix
-npl-fim compare --protocols=tcp,udp,sctp \
+fim compare --protocols=tcp,udp,sctp \
   --aspects=performance,security,complexity \
   --output=protocol-comparison.pdf
 ```
@@ -929,15 +929,15 @@ npl-fim compare --protocols=tcp,udp,sctp \
 ### Educational Content Generation
 ```bash
 # Create progressive learning materials
-npl-fim educational --protocol=ipv6 \
+fim educational --protocol=ipv6 \
   --levels=basic,intermediate,advanced \
   --format=html,pdf \
   --output=ipv6-course/
 
 # Generate quiz materials
-npl-fim quiz-gen --protocols=ethernet,ip,tcp \
+fim quiz-gen --protocols=ethernet,ip,tcp \
   --question-types=identification,analysis \
   --output=networking-quiz.json
 ```
 
-This comprehensive enhancement provides the depth and breadth required for NPL-FIM to effectively generate network protocol diagrams, covering everything from basic usage to advanced integration patterns, educational applications, and professional documentation workflows.
+This comprehensive enhancement provides the depth and breadth required for FIM to effectively generate network protocol diagrams, covering everything from basic usage to advanced integration patterns, educational applications, and professional documentation workflows.

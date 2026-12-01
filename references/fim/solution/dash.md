@@ -1,4 +1,4 @@
-# NPL-FIM: dash
+# FIM: dash
 ⚡ Reactive web applications for Python
 
 ## Installation

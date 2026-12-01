@@ -1,4 +1,4 @@
-# Apache ECharts NPL-FIM Solution
+# Apache ECharts FIM Solution
 
 Apache ECharts is a powerful, open-source JavaScript charting library developed by Apache Software Foundation that provides enterprise-grade interactive data visualizations with extensive customization capabilities. Built for web applications, it delivers high-performance rendering through Canvas and SVG engines, supporting over 20 chart types from basic line and bar charts to complex heatmaps, treemaps, and geographic visualizations. The library offers comprehensive theming, animation, and interaction features that make it suitable for everything from simple dashboards to complex analytical applications.
 
@@ -628,23 +628,23 @@ window.addEventListener('resize', resizeHandler);
 window.removeEventListener('resize', resizeHandler);
 ```
 
-## NPL-FIM Integration Examples
+## FIM Integration Examples
 
 ### Basic Chart Integration
 ```markdown
-⟨npl:fim:echarts⟩
+⟨fim:fim:echarts⟩
 type: line
 title: "Revenue Trends Q1-Q4"
 data: quarterly_revenue
 features: [smooth_line, area_fill, animation]
 theme: business_professional
 responsive: true
-⟨/npl:fim:echarts⟩
+⟨/fim:fim:echarts⟩
 ```
 
 ### Multi-Series Dashboard
 ```markdown
-⟨npl:fim:echarts⟩
+⟨fim:fim:echarts⟩
 type: mixed_dashboard
 layout: grid_2x2
 charts:
@@ -666,12 +666,12 @@ charts:
     position: bottom_right
 theme: dark_analytics
 interactions: [cross_filter, zoom, brush_select]
-⟨/npl:fim:echarts⟩
+⟨/fim:fim:echarts⟩
 ```
 
 ### Real-time Monitoring
 ```markdown
-⟨npl:fim:echarts⟩
+⟨fim:fim:echarts⟩
 type: realtime_line
 title: "System Performance Monitor"
 data_source: websocket://monitoring.example.com/metrics
@@ -685,12 +685,12 @@ performance:
 styling:
   theme: monitoring_dark
   colors: [success_green, warning_yellow, error_red]
-⟨/npl:fim:echarts⟩
+⟨/fim:fim:echarts⟩
 ```
 
 ### Geographic Visualization
 ```markdown
-⟨npl:fim:echarts⟩
+⟨fim:fim:echarts⟩
 type: geographic_heatmap
 title: "Global Sales Distribution"
 map_type: world
@@ -703,12 +703,12 @@ features: [tooltip, zoom, pan, country_labels]
 legend:
   position: bottom_right
   format: currency_millions
-⟨/npl:fim:echarts⟩
+⟨/fim:fim:echarts⟩
 ```
 
 ### Advanced Analytics
 ```markdown
-⟨npl:fim:echarts⟩
+⟨fim:fim:echarts⟩
 type: analytics_suite
 title: "Customer Behavior Analysis"
 charts:
@@ -724,12 +724,12 @@ charts:
     source_target_mapping: page_transitions
 features: [brush_selection, data_zoom, statistical_overlays]
 export_options: [png, svg, pdf, csv]
-⟨/npl:fim:echarts⟩
+⟨/fim:fim:echarts⟩
 ```
 
 ### Performance-Optimized Large Data
 ```markdown
-⟨npl:fim:echarts⟩
+⟨fim:fim:echarts⟩
 type: big_data_visualization
 title: "IoT Sensor Data Analysis"
 data_source: time_series_database
@@ -748,7 +748,7 @@ interaction:
   zoom_levels: [1h, 6h, 1d, 7d, 30d]
   brush_selection: time_range
   tooltip: on_demand_loading
-⟨/npl:fim:echarts⟩
+⟨/fim:fim:echarts⟩
 ```
 
 ## External Resources
@@ -784,4 +784,4 @@ interaction:
 - Data Visualization Gallery: https://github.com/apache/echarts/wiki/Gallery
 - Performance Testing Tools: https://echarts.apache.org/examples/en/editor.html?c=line-large
 
-This comprehensive Apache ECharts metadata reference provides everything needed for successful data visualization implementations, from basic setup to advanced enterprise applications. The NPL-FIM integration examples demonstrate how to leverage the framework's power within structured prompting workflows, making it an essential tool for modern web applications requiring sophisticated data presentation capabilities.
+This comprehensive Apache ECharts metadata reference provides everything needed for successful data visualization implementations, from basic setup to advanced enterprise applications. The FIM integration examples demonstrate how to leverage the framework's power within structured prompting workflows, making it an essential tool for modern web applications requiring sophisticated data presentation capabilities.

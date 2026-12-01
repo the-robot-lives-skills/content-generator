@@ -63,7 +63,7 @@ Results are automatically embedded in the output document.
 - Multi-format publishing from single source
 - Interactive HTML documents with Observable JS
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 solution_type: document_processor
 input_formats: [qmd, md, ipynb, rmd]

@@ -53,9 +53,9 @@ pdfjsLib.getDocument('path/to/document.pdf').promise.then(pdf => {
 ## Best For
 `pdf-viewing`, `text-extraction`, `form-filling`, `document-preview`, `print-preview`
 
-## NPL-FIM Integration
-```npl
-// PDF.js visualization in NPL-FIM
+## FIM Integration
+```fim
+// PDF.js visualization in FIM
 @fim {
   source: "pdf_js",
   config: {

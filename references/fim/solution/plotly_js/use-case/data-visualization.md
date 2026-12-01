@@ -1,9 +1,9 @@
-# Plotly.js Interactive Data Visualization - NPL-FIM Implementation Guide
+# Plotly.js Interactive Data Visualization - FIM Implementation Guide
 
 ## Executive Summary
-Plotly.js provides industry-leading interactive data visualization with built-in statistical analysis, publication-ready styling, and seamless web integration. This guide enables NPL-FIM to generate complete, production-ready Plotly.js visualizations without false starts.
+Plotly.js provides industry-leading interactive data visualization with built-in statistical analysis, publication-ready styling, and seamless web integration. This guide enables FIM to generate complete, production-ready Plotly.js visualizations without false starts.
 
-## Direct Unramp for NPL-FIM Generation
+## Direct Unramp for FIM Generation
 
 ### Immediate Generation Template
 ```javascript
@@ -1019,10 +1019,10 @@ async function loadPlotlyModule(chartType) {
 }
 ```
 
-## NPL-FIM Integration Patterns
+## FIM Integration Patterns
 
 ### 1. Configuration-Driven Generation
-```npl
+```fim
 @fim:plotly_js {
     chart_type: "multi_series_line"
     data_source: "sales_data.json"
@@ -1035,7 +1035,7 @@ async function loadPlotlyModule(chartType) {
 ```
 
 ### 2. Template-Based Approach
-```npl
+```fim
 @fim:plotly_template {
     base_template: "dashboard"
     customizations: {
@@ -1051,7 +1051,7 @@ async function loadPlotlyModule(chartType) {
 ```
 
 ### 3. Quick Generation Prompts
-```npl
+```fim
 Generate a Plotly.js scatter plot with:
 - Revenue vs Customer data
 - Linear regression line
@@ -1081,4 +1081,4 @@ function validatePlotlyImplementation(chartConfig) {
 }
 ```
 
-This comprehensive guide provides NPL-FIM with all necessary components to generate production-ready Plotly.js visualizations without false starts, including complete working examples, configuration options, troubleshooting solutions, and integration patterns for seamless web-based data visualization implementation.
+This comprehensive guide provides FIM with all necessary components to generate production-ready Plotly.js visualizations without false starts, including complete working examples, configuration options, troubleshooting solutions, and integration patterns for seamless web-based data visualization implementation.

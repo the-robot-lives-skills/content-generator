@@ -85,9 +85,9 @@ seqdiag {
 - **Quick Prototyping**: Rapid sequence diagram creation
 - **Print Documentation**: Generating diagrams for static documents
 
-## NPL-FIM Integration
+## FIM Integration
 
-```npl
+```fim
 seqdiag_sequence: ⟪
   actors: [user, server, database]
   interactions: [

@@ -63,13 +63,13 @@ Kino.Mermaid.new(sequence_diagram)
 - **Prototyping**: Quick diagram creation during development
 - **Team Collaboration**: Shared notebook documentation
 
-## NPL-FIM Integration
+## FIM Integration
 **Intent**: `visual_documentation` for LiveBook-based diagram rendering
 **Syntax**: Standard Mermaid syntax within LiveBook cells
 **Output**: Rendered SVG diagrams in notebook interface
 **Context**: Elixir development and documentation workflows
 
-```npl
+```fim
 ⟪kino_mermaid_integration⟫ ↦ {
   environment: "livebook_notebook",
   syntax: "mermaid_standard",

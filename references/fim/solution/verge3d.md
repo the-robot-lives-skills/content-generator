@@ -1,4 +1,4 @@
-# Verge3D NPL-FIM Solution
+# Verge3D FIM Solution
 
 Verge3D creates interactive 3D web applications from Blender/3ds Max/Maya without coding.
 
@@ -39,15 +39,15 @@ app.loadScene('scene.gltf', () => {
 });
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:verge3d⟩
+⟨fim:fim:verge3d⟩
 source: blender_scene
 puzzles: visual_logic
 physics: enabled
 ar_mode: webxr
-⟨/npl:fim:verge3d⟩
+⟨/fim:fim:verge3d⟩
 ```
 
 ## Key Features

@@ -76,7 +76,7 @@ const motionPath = new mojs.Shape({
 }).play();
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Motion graphics controller
 const mojsController = {

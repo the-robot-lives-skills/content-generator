@@ -66,7 +66,7 @@ plot(iris, x=:Species, y=:SepalLength,
 - Users familiar with ggplot2 syntax
 - Academic and research applications
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
 ## Gadfly.jl Statistical Plot

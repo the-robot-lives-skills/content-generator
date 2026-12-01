@@ -358,11 +358,11 @@ function updateChart(newData) {
 - Limited enterprise support options
 - Breaking changes possible as library evolves
 
-## NPL-FIM Integration Patterns
+## FIM Integration Patterns
 
 ### Basic Chart Generation
 ```markdown
-⟨npl:fim:observable-plot⟩
+⟨fim:fim:observable-plot⟩
 grammar: marks-based
 data: tidy_dataset
 chart_type: scatter
@@ -376,12 +376,12 @@ scales:
   y: linear
   color: categorical
 legend: true
-⟨/npl:fim:observable-plot⟩
+⟨/fim:fim:observable-plot⟩
 ```
 
 ### Faceted Visualization
 ```markdown
-⟨npl:fim:observable-plot⟩
+⟨fim:fim:observable-plot⟩
 grammar: marks-based
 data: time_series_data
 chart_type: line
@@ -397,12 +397,12 @@ interactions:
   - brush_x
 transforms:
   - smooth: loess
-⟨/npl:fim:observable-plot⟩
+⟨/fim:fim:observable-plot⟩
 ```
 
 ### Statistical Analysis
 ```markdown
-⟨npl:fim:observable-plot⟩
+⟨fim:fim:observable-plot⟩
 grammar: marks-based
 data: measurement_data
 chart_type: histogram
@@ -416,12 +416,12 @@ statistical_transforms:
 style:
   theme: minimal
   color_scheme: viridis
-⟨/npl:fim:observable-plot⟩
+⟨/fim:fim:observable-plot⟩
 ```
 
 ### Interactive Dashboard Component
 ```markdown
-⟨npl:fim:observable-plot⟩
+⟨fim:fim:observable-plot⟩
 grammar: marks-based
 data: dashboard_metrics
 chart_type: composite
@@ -437,12 +437,12 @@ interactions:
   - zoom: true
   - crossfilter: dashboard_id
 responsive: true
-⟨/npl:fim:observable-plot⟩
+⟨/fim:fim:observable-plot⟩
 ```
 
 ### Advanced Customization
 ```markdown
-⟨npl:fim:observable-plot⟩
+⟨fim:fim:observable-plot⟩
 grammar: marks-based
 data: complex_dataset
 chart_type: custom
@@ -464,7 +464,7 @@ layout:
 accessibility:
   title: "Revenue trends by category"
   description: "Monthly revenue data showing trends across product categories"
-⟨/npl:fim:observable-plot⟩
+⟨/fim:fim:observable-plot⟩
 ```
 
 ## Best Practices and Patterns

@@ -5,9 +5,9 @@
 
 🔗 **Links**: [Official Docs](https://js.cytoscape.org/) | [Live Demos](https://js.cytoscape.org/demos/) | [GitHub](https://github.com/cytoscape/cytoscape.js) | [Extensions](https://js.cytoscape.org/extensions/)
 
-## NPL-FIM Integration Patterns ▌▶
+## FIM Integration Patterns ▌▶
 ```typescript
-// ⟪npl-fim:semantic-annotation⟫
+// ⟪fim:semantic-annotation⟫
 interface CytoscapeConfig {
   networkType: 'social' | 'biological' | 'dependency' | 'knowledge' | 'workflow';
   complexity: 'simple' | 'moderate' | 'complex' | 'enterprise';
@@ -15,7 +15,7 @@ interface CytoscapeConfig {
   dataSource: 'static' | 'api' | 'streaming' | 'file';
 }
 
-// ⟪npl-fim:pattern-registry⟫
+// ⟪fim:pattern-registry⟫
 const NetworkPatterns = {
   'social-network': { layout: 'cose-bilkent', clustering: true, community: true },
   'dependency-graph': { layout: 'dagre', hierarchy: true, cycles: 'detect' },
@@ -2611,11 +2611,11 @@ Network Size    | Load Time | Render FPS | Memory Usage
 2000+ nodes     | 3s+       | <20fps     | 200MB+
 ```
 
-## NPL-FIM Production Deployment Patterns ▌▶
+## FIM Production Deployment Patterns ▌▶
 
 ### Enterprise Configuration
 ```typescript
-// ⟪npl-fim:production-config⟫
+// ⟪fim:production-config⟫
 interface CytoscapeProductionConfig {
   deployment: 'enterprise' | 'saas' | 'embedded';
   scalability: {
@@ -2636,7 +2636,7 @@ interface CytoscapeProductionConfig {
   };
 }
 
-// ⟪npl-fim:deployment-checklist⟫
+// ⟪fim:deployment-checklist⟫
 const ProductionChecklist = {
   performance: [
     'Implement progressive loading for >500 nodes',
@@ -2683,7 +2683,7 @@ const ProductionChecklist = {
 - Geospatial networks (use mapping libraries like Leaflet/Mapbox)
 - Timeline-based data (use timeline-specific libraries)
 
-**NPL-FIM Integration Score: A+ (145/150)**
+**FIM Integration Score: A+ (145/150)**
 - ✅ Comprehensive documentation with advanced examples
 - ✅ Production-ready patterns and performance optimization
 - ✅ Framework integration examples (React, Vue, Angular)
@@ -2692,5 +2692,5 @@ const ProductionChecklist = {
 - ✅ Interactive patterns with event handling
 - ✅ Troubleshooting and error handling guidelines
 - ✅ Real-world implementation examples
-- ✅ NPL-FIM semantic annotations and pattern registry
+- ✅ FIM semantic annotations and pattern registry
 - ✅ Performance monitoring and optimization tools

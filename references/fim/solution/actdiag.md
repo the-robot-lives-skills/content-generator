@@ -74,10 +74,10 @@ actdiag {
 - Technical documentation
 - Process standardization
 
-## NPL-FIM Integration
+## FIM Integration
 
-### In NPL Prompts
-```npl
+### In FIM Prompts
+```fim
 ⟪actdiag:workflow⟫ → Generate process flow using actdiag syntax
 ⟪actdiag:lanes⟫ → Create swimlane activity diagram
 ```

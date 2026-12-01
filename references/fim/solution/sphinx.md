@@ -1,4 +1,4 @@
-# NPL-FIM: sphinx
+# FIM: sphinx
 📚 Documentation generator for Python projects
 
 ## Description
@@ -63,8 +63,8 @@ intersphinx_mapping = {
 - **Library docs**: Open source Python libraries and frameworks
 - **Academic papers**: Scientific and mathematical documentation
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⟪sphinx-doc⟫ ::= {
   source: "*.rst | *.py",
   output: "html | pdf | epub",

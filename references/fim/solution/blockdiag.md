@@ -51,7 +51,7 @@ blockdiag {
 ## Best For
 `system-architecture`, `network-topology`, `component-diagrams`, `simple-workflows`, `infrastructure-maps`
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 fim_type: blockdiag
 fim_version: 1.0

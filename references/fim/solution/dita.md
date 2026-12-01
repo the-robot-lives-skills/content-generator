@@ -53,9 +53,9 @@ Output formats: PDF, HTML5, EPUB, Markdown, Word
 - Multi-channel publishing workflows
 - Teams with dedicated documentation infrastructure
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
-npl_fim:
+fim:
   solution: dita
   capabilities:
     - topic_typing: Structured content classification

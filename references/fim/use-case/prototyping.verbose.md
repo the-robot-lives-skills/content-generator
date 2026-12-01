@@ -1,11 +1,11 @@
-# NPL-FIM Prototyping Guide
+# FIM Prototyping Guide
 
 ## Table of Contents
 1. [Required Dependencies](#required-dependencies)
 2. [React Component Patterns](#react-component-patterns)
 3. [TypeScript Integration](#typescript-integration)
 4. [State Management](#state-management)
-5. [NPL-FIM Templates](#npl-fim-templates)
+5. [FIM Templates](#fim-templates)
 6. [Testing Patterns](#testing-patterns)
 7. [Documentation Links](#documentation-links)
 
@@ -199,10 +199,10 @@ export const useCartStore = create<CartStore>()(
 );
 ```
 
-## NPL-FIM Templates
+## FIM Templates
 
 ### Component Generation Template
-```npl-fim
+```fim
 Generate React component:
 Context: E-commerce product display
 Requirements:
@@ -220,7 +220,7 @@ Include:
 ```
 
 ### Dashboard Prototype Template
-```npl-fim
+```fim
 Build dashboard layout:
 Stack: React 18 + TypeScript + Recharts
 Features:
@@ -237,7 +237,7 @@ Provide:
 ```
 
 ### Form System Template
-```npl-fim
+```fim
 Create form validation system:
 Library: React Hook Form + Zod
 Components:

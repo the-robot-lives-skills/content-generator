@@ -76,9 +76,9 @@ Key elements:
 - Archival and preservation
 - Cross-platform music sharing
 
-## NPL-FIM Integration
+## FIM Integration
 ```
-npl-fim:music/notation format:musicxml {
+fim:music/notation format:musicxml {
   score: score-partwise
   parts: [instrument definitions]
   measures: [time-ordered bars]

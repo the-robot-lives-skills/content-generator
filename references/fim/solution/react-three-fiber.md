@@ -1,4 +1,4 @@
-# React Three Fiber NPL-FIM Solution
+# React Three Fiber FIM Solution
 
 React Three Fiber (R3F) provides React components for Three.js with declarative scene graphs.
 
@@ -35,15 +35,15 @@ function Scene() {
 }
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:r3f⟩
+⟨fim:fim:r3f⟩
 components: declarative
 state: react-hooks
 physics: @react-three/cannon
 postprocessing: enabled
-⟨/npl:fim:r3f⟩
+⟨/fim:fim:r3f⟩
 ```
 
 ## Key Features

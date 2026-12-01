@@ -1,4 +1,4 @@
-# NPL-FIM Document Processing: Production-Ready Implementation Guide
+# FIM Document Processing: Production-Ready Implementation Guide
 
 ## Table of Contents
 
@@ -39,8 +39,8 @@ class ProcessingResult:
 def process_technical_document(content: str) -> ProcessingResult:
     """Real implementation that processes content immediately"""
 
-    # Apply NPL-FIM semantic markup
-    npl_content = f"""⟪document:technical-guide⟫
+    # Apply FIM semantic markup
+    fim_content = f"""⟪document:technical-guide⟫
 ↦ audience: Developers
 ↦ quality_threshold: 85
 ↦ validation: automated
@@ -53,7 +53,7 @@ def process_technical_document(content: str) -> ProcessingResult:
     # Calculate actual quality metrics
     issues = []
     quality_metrics = {
-        'structure': check_structure(npl_content),
+        'structure': check_structure(fim_content),
         'clarity': assess_clarity(content),
         'completeness': evaluate_completeness(content),
         'accessibility': test_accessibility(content)
@@ -63,7 +63,7 @@ def process_technical_document(content: str) -> ProcessingResult:
     grade = calculate_grade(overall_score)
 
     return ProcessingResult(
-        content=npl_content,
+        content=fim_content,
         quality_score=overall_score,
         grade=grade,
         issues=issues,
@@ -136,14 +136,14 @@ class DocumentQualityAnalyzer:
 
     def assess_semantic_hierarchy(self, content: str) -> float:
         """Real implementation of hierarchy assessment"""
-        npl_sections = re.findall(r'⟪section:(.*?)⟫', content)
+        fim_sections = re.findall(r'⟪section:(.*?)⟫', content)
         markdown_headers = re.findall(r'^#+\s+(.+)$', content, re.MULTILINE)
 
         hierarchy_score = 0.0
 
-        # Check NPL-FIM structure
-        if npl_sections:
-            hierarchy_score += 40.0  # Base score for NPL structure
+        # Check FIM structure
+        if fim_sections:
+            hierarchy_score += 40.0  # Base score for FIM structure
 
         # Validate header hierarchy
         header_levels = [len(re.match(r'^#+', h).group()) for h in re.findall(r'^#+.*$', content, re.MULTILINE)]
@@ -379,7 +379,7 @@ def generate_recommendations(quality_metrics: Dict[str, float]) -> List[str]:
     recommendations = []
 
     if quality_metrics['structural_integrity'] < 80:
-        recommendations.append("Add proper NPL-FIM semantic markup with ⟪section⟫ tags")
+        recommendations.append("Add proper FIM semantic markup with ⟪section⟫ tags")
         recommendations.append("Create logical heading hierarchy without skipping levels")
 
     if quality_metrics['content_coherence'] < 80:
@@ -446,11 +446,11 @@ def test_accessibility(content: str) -> float:
 
 ### Document Quality Recognition Matrix
 
-NPL-FIM evaluates documents across five critical dimensions:
+FIM evaluates documents across five critical dimensions:
 
-```npl
+```fim
 ⟪quality-framework⟫
-  ↦ structural_integrity: NPL-FIM semantic markup validation (40%) + header hierarchy (30%) + TOC presence (20%) + section balance (10%)
+  ↦ structural_integrity: FIM semantic markup validation (40%) + header hierarchy (30%) + TOC presence (20%) + section balance (10%)
   ↦ content_coherence: Transition word usage (30%) + paragraph length consistency (25%) + code-text balance (25%) + clear conclusions (20%)
   ↦ format_consistency: Title case headers (-5 per violation) + code block language specs (-10 per missing) + list formatting consistency
   ↦ accessibility_score: Alt text coverage (30%) + reading level analysis (25%) + descriptive links (25%) + header hierarchy (20%)
@@ -470,7 +470,7 @@ NPL-FIM evaluates documents across five critical dimensions:
 
 ### Executive Report Template
 
-```npl
+```fim
 ⟪document:executive-report⟫
   ↦ audience: C-level stakeholders
   ↦ length_target: 2-4 pages
@@ -495,7 +495,7 @@ NPL-FIM evaluates documents across five critical dimensions:
 
 ### Technical Documentation Template
 
-```npl
+```fim
 ⟪document:technical-guide⟫
   ↦ audience: Developers and integrators
   ↦ structure: Problem → Solution → Implementation
@@ -520,7 +520,7 @@ NPL-FIM evaluates documents across five critical dimensions:
 
 ### Research Paper Template
 
-```npl
+```fim
 ⟪document:academic-paper⟫
   ↦ format: IEEE/ACM conference standard
   ↦ citation_style: Consistent throughout
@@ -549,7 +549,7 @@ The complete evaluation function that integrates all quality metrics:
 
 ```python
 def evaluate_document_quality(document_content: str, document_type: str = 'technical') -> Dict:
-    """NPL-FIM Quality Recognition Framework - Production Implementation"""
+    """FIM Quality Recognition Framework - Production Implementation"""
 
     analyzer = DocumentQualityAnalyzer()
 
@@ -581,7 +581,7 @@ def evaluate_document_quality(document_content: str, document_type: str = 'techn
 
 # Example usage with real results:
 sample_doc = """
-# NPL Document Processing Guide
+# FIM Document Processing Guide
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -589,10 +589,10 @@ sample_doc = """
 3. [Usage](#usage)
 
 ## Introduction
-This guide demonstrates NPL-FIM document processing capabilities.
+This guide demonstrates FIM document processing capabilities.
 
 ## Setup
-Install dependencies: `pip install npl-fim`
+Install dependencies: `pip install fim`
 
 ## Usage
 Process documents with quality validation:
@@ -602,7 +602,7 @@ print(f"Quality: {result.grade}")
 ```
 
 ## Conclusion
-NPL-FIM provides systematic quality assessment for professional documents.
+FIM provides systematic quality assessment for professional documents.
 """
 
 # Run the evaluation
@@ -616,7 +616,7 @@ for metric, score in evaluation['quality_metrics'].items():
 ### Quality Checkpoints
 
 **Pre-Production Validation**:
-1. Structural hierarchy validates to NPL-FIM standards
+1. Structural hierarchy validates to FIM standards
 2. Content coherence score exceeds 75%
 3. Multi-format conversion produces consistent output
 4. Accessibility requirements met for target audience
@@ -650,16 +650,16 @@ for metric, score in evaluation['quality_metrics'].items():
 ## Production Workflow
 
 ### 1. Content Creation
-```npl
+```fim
 ⟪workflow:content-creation⟫
   ↦ template_selection: technical (developers), executive (C-suite), academic (researchers)
-  ↦ content_development: NPL-FIM markup applied, semantic sections defined, quality checkpoints every 500 words
+  ↦ content_development: FIM markup applied, semantic sections defined, quality checkpoints every 500 words
   ↦ quality_gates: Structure validation (75+), accessibility check (80+), format consistency (85+)
 ⟪/workflow:content-creation⟫
 ```
 
 ### 2. Quality Validation
-```npl
+```fim
 ⟪workflow:quality-validation⟫
   ↦ automated_assessment: DocumentQualityAnalyzer.evaluate() with 5-metric scoring system
   ↦ manual_review: Technical writer approval, stakeholder feedback, accessibility audit
@@ -668,16 +668,16 @@ for metric, score in evaluation['quality_metrics'].items():
 ```
 
 ### 3. Multi-Format Generation
-```npl
+```fim
 ⟪workflow:format-generation⟫
-  ↦ primary_format: Markdown with NPL-FIM semantic markup
+  ↦ primary_format: Markdown with FIM semantic markup
   ↦ derivative_formats: HTML (web), PDF (print), DOCX (collaboration), EPUB (mobile)
   ↦ quality_preservation: Pandoc conversion testing, format-specific validation, visual consistency check
 ⟪/workflow:format-generation⟫
 ```
 
 ### 4. Distribution
-```npl
+```fim
 ⟪workflow:distribution⟫
   ↦ delivery_channels: GitHub Pages (developers), SharePoint (executives), Learning Management System (training)
   ↦ access_controls: Public documentation, authenticated corporate access, role-based permissions
@@ -702,7 +702,7 @@ for metric, score in evaluation['quality_metrics'].items():
 - Format conversion failures or inconsistencies
 
 ### Immediate Quality Improvements
-1. **Structure Enhancement**: Apply NPL-FIM semantic markup
+1. **Structure Enhancement**: Apply FIM semantic markup
 2. **Content Optimization**: Focus on audience-specific value
 3. **Format Consistency**: Standardize styling and presentation
 4. **Accessibility Upgrade**: Add proper alt text and ARIA labels
@@ -770,8 +770,8 @@ markdownlint test.md
 
 **Problem**: Poor structural integrity scores
 ```python
-# Debug NPL-FIM markup
-def validate_npl_structure(content):
+# Debug FIM markup
+def validate_fim_structure(content):
     opening_tags = re.findall(r'⟪[^⟫]+⟫', content)
     closing_tags = re.findall(r'⟪/[^⟫]+⟫', content)
 
@@ -920,7 +920,7 @@ jobs:
 - **Overall Quality Grade**: Target A (90+), Minimum B (80+) for production
 - **Accessibility Compliance**: 95% score on evaluation metrics, zero critical violations
 - **Multi-Format Conversion**: 98% success rate across HTML, PDF, DOCX, EPUB formats
-- **Structural Integrity**: NPL-FIM markup coverage 100%, logical header hierarchy maintained
+- **Structural Integrity**: FIM markup coverage 100%, logical header hierarchy maintained
 - **Content Coherence**: Average 85+ score with appropriate transition usage and flow
 
 ### Production Efficiency Metrics
@@ -934,13 +934,13 @@ jobs:
 - **Setup Time**: Complete system deployment in <30 minutes with provided scripts
 - **Learning Curve**: Team proficiency achieved within 2 weeks of training
 - **Quality Improvement**: 40% average score increase within first month of implementation
-- **Error Reduction**: 75% fewer format-related issues after NPL-FIM adoption
+- **Error Reduction**: 75% fewer format-related issues after FIM adoption
 - **Maintenance Effort**: 60% reduction in document update complexity and time
 
 ### Real-World Performance Targets
 
 **Technical Documentation**:
-- Structure: 85+ (proper NPL-FIM markup, clear hierarchy)
+- Structure: 85+ (proper FIM markup, clear hierarchy)
 - Clarity: 80+ (good code-to-text ratio, logical flow)
 - Accessibility: 90+ (proper alt text, readable language)
 - Completeness: 85+ (examples, setup, troubleshooting)
@@ -959,7 +959,7 @@ jobs:
 
 ## Conclusion
 
-This NPL-FIM document processing implementation provides immediate, production-ready tools for systematic quality assessment and multi-format document generation. The complete Python codebase, dependency specifications, and troubleshooting guide enable teams to deploy professional document processing pipelines within hours rather than weeks.
+This FIM document processing implementation provides immediate, production-ready tools for systematic quality assessment and multi-format document generation. The complete Python codebase, dependency specifications, and troubleshooting guide enable teams to deploy professional document processing pipelines within hours rather than weeks.
 
 Key advantages of this approach:
 - **Immediate Implementation**: Working code examples that run out-of-the-box

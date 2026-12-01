@@ -56,8 +56,8 @@
 - API documentation (with tools like Slate)
 - Note-taking and knowledge bases
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜markdown-processor|md|FIM@1.0⌝
 format: markdown
 parser: markdown-it
@@ -66,4 +66,4 @@ output: html | ast | pdf
 ⌞markdown-processor⌟
 ```
 
-NPL agents can leverage Markdown for documentation generation, annotation systems, and structured content templates through FIM's unified interface.
+FIM agents can leverage Markdown for documentation generation, annotation systems, and structured content templates through FIM's unified interface.

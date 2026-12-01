@@ -1,4 +1,4 @@
-# NPL-FIM: altair
+# FIM: altair
 📈 Declarative statistical visualization based on Vega-Lite
 
 ## Overview

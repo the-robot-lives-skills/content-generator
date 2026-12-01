@@ -1,4 +1,4 @@
-# NPL-FIM: matplotlib
+# FIM: matplotlib
 🎨 Comprehensive plotting library for Python
 
 ## Installation

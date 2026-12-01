@@ -57,13 +57,13 @@ HTML5 semantic markup language for structuring web-based documentation and inter
 - API documentation portals
 - Knowledge bases
 
-## NPL-FIM Integration
+## FIM Integration
 ```html
-<div class="npl-fim-output" data-format="html">
+<div class="fim-output" data-format="html">
     <section class="generated-content">
         <!-- Dynamic content insertion point -->
     </section>
 </div>
 ```
 
-Supports inline rendering of NPL-FIM generated content with semantic markup preservation.
+Supports inline rendering of FIM generated content with semantic markup preservation.

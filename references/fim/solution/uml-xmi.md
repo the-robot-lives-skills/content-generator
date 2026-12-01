@@ -54,8 +54,8 @@ Standards-based XML format for exchanging UML models and metamodels between mode
 - **Tool Integration**: Connecting modeling tools in toolchains
 - **Model Analysis**: Programmatic model inspection and metrics
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 fim:xmi[class-diagram] {
   source: "model.xmi"
   filter: "Package[@name='domain']"

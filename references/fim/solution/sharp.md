@@ -50,8 +50,8 @@ sharp('large.png')
 - Thumbnail generation services
 - Image format conversion at scale
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⟪image-processor:sharp⟫
   .capability: "server-side image manipulation"
   .performance: "high-throughput with libvips"

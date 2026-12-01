@@ -1,6 +1,6 @@
 # Paper.js Vector Graphics Framework
 
-**NPL-FIM Solution**: Professional vector graphics scripting framework for HTML5 Canvas with comprehensive 2D graphics capabilities, scene graph architecture, and powerful path manipulation tools.
+**FIM Solution**: Professional vector graphics scripting framework for HTML5 Canvas with comprehensive 2D graphics capabilities, scene graph architecture, and powerful path manipulation tools.
 
 ## Official Resources
 
@@ -219,12 +219,12 @@ textPath.fillColor = 'blue';
 textPath.smooth();
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ### Vector Graphics Patterns
 ```javascript
-// Advanced Paper.js NPL-FIM controller with comprehensive patterns
-const paperNPLController = {
+// Advanced Paper.js FIM controller with comprehensive patterns
+const paperFIMController = {
   // Generative pattern creation
   createPattern: (config = {}) => {
     const { count = 10, type = 'circle', colorScheme = 'rainbow' } = config;
@@ -320,23 +320,23 @@ const paperNPLController = {
   }
 };
 
-// Usage examples for NPL-FIM workflows
+// Usage examples for FIM workflows
 const examples = {
   // Create complex visualization
   setupVisualization: () => {
-    const pattern = paperNPLController.createPattern({
+    const pattern = paperFIMController.createPattern({
       count: 15,
       type: 'polygon',
       colorScheme: 'warm'
     });
 
-    paperNPLController.animateGroup(pattern);
+    paperFIMController.animateGroup(pattern);
     return pattern;
   },
 
   // Interactive chart creation
   setupChart: (data) => {
-    const chart = paperNPLController.createDataVisualization(data);
+    const chart = paperFIMController.createDataVisualization(data);
 
     // Add interactivity
     chart.onMouseEnter = function(event) {

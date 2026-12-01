@@ -97,7 +97,7 @@ function animate() {
 animate();
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Canvas utility patterns
 const canvasUtils = {

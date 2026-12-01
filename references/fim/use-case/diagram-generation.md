@@ -5,7 +5,7 @@ UML diagrams, flowcharts, and technical documentation diagrams.
 ## WWHW
 **What**: Programmatically generating technical diagrams, flowcharts, and UML representations.
 **Why**: Automate documentation, ensure consistency, and maintain diagrams as code alongside projects.
-**How**: Using Mermaid.js, PlantUML, or SVG generation with NPL-FIM for dynamic diagram creation.
+**How**: Using Mermaid.js, PlantUML, or SVG generation with FIM for dynamic diagram creation.
 **When**: Software documentation, system design, process flows, architecture documentation.
 
 ## When to Use
@@ -20,7 +20,7 @@ UML diagrams, flowcharts, and technical documentation diagrams.
 
 ## Quick Example
 ```mermaid
-// Mermaid flowchart with NPL-FIM integration
+// Mermaid flowchart with FIM integration
 graph TD
     A[Start] --> B{Decision}
     B -->|Yes| C[Process A]

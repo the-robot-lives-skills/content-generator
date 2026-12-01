@@ -53,7 +53,7 @@ VegaLite.new(width: 400, height: 300)
 - **Reports**: Notebook-based data analysis reports
 - **Real-time data**: Streaming visualizations with Kino.animate
 
-## NPL-FIM Integration
+## FIM Integration
 ```fim
 @component: kino_vega_lite_chart
 @type: visualization

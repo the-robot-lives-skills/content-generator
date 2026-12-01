@@ -53,10 +53,10 @@
 \end{tikzpicture}
 ```
 
-## NPL-FIM Export
+## FIM Export
 ```javascript
-// Generate TikZ from NPL graph
-const graph = npl.parseGraph("A→B→C; B→D");
+// Generate TikZ from FIM graph
+const graph = fim.parseGraph("A→B→C; B→D");
 const tikz = graph.toTikZ();
 // Output: \node (A) {A}; \node (B) {B}; ...
 ```

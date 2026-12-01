@@ -71,10 +71,10 @@ beginfig(3);
 endfig;
 ```
 
-## NPL-FIM Export
+## FIM Export
 ```javascript
-// Convert NPL path to MetaPost
-const path = npl.parsePath("M0,0 C1,2 2,1 3,0");
+// Convert FIM path to MetaPost
+const path = fim.parsePath("M0,0 C1,2 2,1 3,0");
 const mp = path.toMetaPost();
 // Output: (0,0){right}..(1cm,2cm)..(3cm,0)
 ```

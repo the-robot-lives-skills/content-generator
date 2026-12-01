@@ -1,5 +1,5 @@
 # Prototyping Refinement
-*Iterative improvement of initial prototypes through user feedback integration and optimization cycles* — see the **npl-fim** agent for the full FIM visualization system.
+*Iterative improvement of initial prototypes through user feedback integration and optimization cycles* — see the **fim** agent for the full FIM visualization system.
 
 ## When to Use
 • You have a working prototype that needs enhancement based on user testing or stakeholder feedback

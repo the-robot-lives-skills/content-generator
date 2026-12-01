@@ -46,8 +46,8 @@ export const TitleCard = () => {
 - Personalized/templated video at scale (Lambda)
 - Reusable intro/outro and motion-graphic components
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜remotion-video|remotion|FIM@1.0⌝
 format: mp4 | webm | gif
 runtime: react + chromium
@@ -57,4 +57,4 @@ output: motion-graphic-video
 ⌞remotion-video⌟
 ```
 
-NPL agents use Remotion when content must become a programmatic, data-driven video — social promos or explainers rendered from React compositions.
+FIM agents use Remotion when content must become a programmatic, data-driven video — social promos or explainers rendered from React compositions.

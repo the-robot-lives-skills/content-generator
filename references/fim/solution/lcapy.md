@@ -45,7 +45,7 @@ cct.draw()
 - Limited component models
 - Symbolic complexity grows
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: lcapy
 analysis: symbolic|numeric

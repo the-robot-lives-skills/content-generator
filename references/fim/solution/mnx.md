@@ -52,9 +52,9 @@ MNX is the next-generation music notation format developed by the W3C Music Nota
 - Projects needing extensible notation formats
 - Research and experimental music notation systems
 
-## NPL-FIM Integration
-```npl
-<npl-fim-mnx>
+## FIM Integration
+```fim
+<fim-mnx>
   format: "mnx-json"
   version: "1.0-draft"
   features:
@@ -65,9 +65,9 @@ MNX is the next-generation music notation format developed by the W3C Music Nota
   render_pipeline:
     1. Parse MNX JSON/XML structure
     2. Extract musical elements and metadata
-    3. Generate NPL-FIM notation graph
+    3. Generate FIM notation graph
     4. Apply rendering transformations
-</npl-fim-mnx>
+</fim-mnx>
 ```
 
 ## Implementation Notes

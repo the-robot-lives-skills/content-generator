@@ -65,9 +65,9 @@ Kino.ETS.new(:stats, refresh: 1000)  # Update every second
 - **Learning**: Understanding ETS behavior and operations
 - **Performance Analysis**: Watching table growth and access patterns
 
-## NPL-FIM Integration
+## FIM Integration
 
-```npl
+```fim
 ⟪kino-ets-fim⟫
 ↦ context: LiveBook ETS table inspection
 ↦ input: ETS table reference or name

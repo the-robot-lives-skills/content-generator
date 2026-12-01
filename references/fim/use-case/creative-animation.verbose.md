@@ -1,9 +1,9 @@
-# NPL-FIM Creative Animation Production Guide
-⌜npl-fim|animation|v2.0⌝
+# FIM Creative Animation Production Guide
+⌜fim|animation|v2.0⌝
 
 ## Table of Contents
 1. [Core Animation Framework](#core-animation-framework)
-2. [NPL-FIM Invocation Patterns](#npl-fim-invocation-patterns)
+2. [FIM Invocation Patterns](#fim-invocation-patterns)
 3. [Complete Implementation Examples](#complete-implementation-examples)
 4. [Dependencies & Environment](#dependencies--environment)
 5. [Quality Assurance Framework](#quality-assurance-framework)
@@ -119,10 +119,10 @@ export class AnimationCore extends EventEmitter {
 }
 ```
 
-## NPL-FIM Invocation Patterns
+## FIM Invocation Patterns
 
 ### Pattern 1: Particle System Generation
-```npl-fim
+```fim
 ⟪fim:creative-animation⟫
 → create: particle_system
 → config: {
@@ -145,7 +145,7 @@ export class AnimationCore extends EventEmitter {
 ```
 
 ### Pattern 2: Procedural Shape Morphing
-```npl-fim
+```fim
 ⟪fim:shape-morph⟫
 → sequence: [
     circle(r:100) ↦ square(w:180) @ ease_cubic(2s),
@@ -570,4 +570,4 @@ class PerformanceMonitor {
 - [Creative Coding Club](https://creative-coding.decontextualize.com/) - NYU course materials
 - [Nature of Code](https://natureofcode.com/) - Simulation algorithms
 
-⌞npl-fim|animation⌟
+⌞fim|animation⌟

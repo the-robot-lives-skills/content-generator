@@ -2752,4 +2752,4 @@ class MobileOptimizer {
 - **Content Security Policy**: Implement CSP headers for additional security
 - **User Data Protection**: Secure handling of user-generated content
 
-This comprehensive NPL-FIM metadata provides a complete reference for 3D development with Babylon.js, covering everything from basic setup to advanced optimization techniques and production deployment strategies.
+This comprehensive FIM metadata provides a complete reference for 3D development with Babylon.js, covering everything from basic setup to advanced optimization techniques and production deployment strategies.

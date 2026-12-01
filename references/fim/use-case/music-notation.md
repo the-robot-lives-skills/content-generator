@@ -1,11 +1,11 @@
 # Music Notation
-Generate sheet music, tablature, chord charts, and musical scores using NPL-FIM.
+Generate sheet music, tablature, chord charts, and musical scores using FIM.
 [Documentation](https://lilypond.org/doc/v2.24/Documentation/notation/index.html)
 
 ## WWHW
 **What:** Create musical notation in various formats (sheet music, tabs, chord charts)
 **Why:** Convert musical ideas to readable notation for musicians and composers
-**How:** Use LilyPond, ABC notation, or ASCII tab formats through NPL-FIM
+**How:** Use LilyPond, ABC notation, or ASCII tab formats through FIM
 **When:** Composing, transcribing, educational materials, or musical analysis
 
 ## When to Use

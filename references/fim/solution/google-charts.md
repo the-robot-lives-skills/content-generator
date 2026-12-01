@@ -1,4 +1,4 @@
-# Google Charts NPL-FIM Solution
+# Google Charts FIM Solution
 
 Google Charts offers free, powerful charts with Google's data visualization expertise.
 
@@ -37,15 +37,15 @@ function drawChart() {
 }
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ```markdown
-⟨npl:fim:google-charts⟩
+⟨fim:fim:google-charts⟩
 chart: donut
 data_source: spreadsheet_url
 interactive: true
 responsive: true
-⟨/npl:fim:google-charts⟩
+⟨/fim:fim:google-charts⟩
 ```
 
 ## Key Features

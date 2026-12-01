@@ -65,7 +65,7 @@ editor.stop();
 - Collaborative music creation applications
 - School and university music programs
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 fim_adapter: noteflight
 capabilities:

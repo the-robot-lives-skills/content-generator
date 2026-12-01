@@ -39,10 +39,10 @@ MathJax.startup.document.clear();
 MathJax.startup.document.updateDocument();
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
-// Render NPL math expressions
-const expr = nplFim.parse("∑[n=1→∞] 1/n²");
+// Render FIM math expressions
+const expr = fim.parse("∑[n=1→∞] 1/n²");
 const mathml = expr.toMathML();
 MathJax.mathml2chtml(mathml);
 ```

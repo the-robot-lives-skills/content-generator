@@ -132,7 +132,7 @@ function draw() {
 }
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Creative ML patterns
 const ml5Patterns = {

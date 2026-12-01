@@ -75,10 +75,10 @@ api.evalCommand("plane = x + y + z = 6");
 api.evalCommand("curve3d = Curve(cos(t), sin(t), t, t, 0, 4π)");
 ```
 
-## NPL-FIM Export
+## FIM Export
 ```javascript
-// Export NPL construction to GeoGebra
-const nplConstruct = npl.parse("circle(center: O, radius: 3)");
-const ggbCommands = nplConstruct.toGeoGebra();
+// Export FIM construction to GeoGebra
+const fimConstruct = fim.parse("circle(center: O, radius: 3)");
+const ggbCommands = fimConstruct.toGeoGebra();
 ggbCommands.forEach(cmd => api.evalCommand(cmd));
 ```

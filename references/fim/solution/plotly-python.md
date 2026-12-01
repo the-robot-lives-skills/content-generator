@@ -1,4 +1,4 @@
-# NPL-FIM: plotly-python
+# FIM: plotly-python
 🎯 Interactive plotting library with web-based output
 
 ## Installation

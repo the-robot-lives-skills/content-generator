@@ -95,9 +95,9 @@ Kino.JS.new(content, js: js, css: css)
 - Prototype testing
 - JavaScript library integration
 
-## NPL-FIM Integration
+## FIM Integration
 
-```npl
+```fim
 ⟪kino-js-widget⟫ →
   content: ⟪html-structure⟫
   js: ⟪widget-behavior⟫

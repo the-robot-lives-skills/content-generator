@@ -1,4 +1,4 @@
-# NPL-FIM: Plots.jl
+# FIM: Plots.jl
 📊 Julia's unified plotting interface with multiple backend support
 
 ## Description

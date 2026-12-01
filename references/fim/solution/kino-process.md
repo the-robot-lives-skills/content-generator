@@ -65,13 +65,13 @@ Kino.Process.memory_usage()
 - **Learning Tool**: Teaching OTP supervision principles
 - **Development Workflow**: Live debugging during application development
 
-## NPL-FIM Integration
+## FIM Integration
 **Intent**: `system_monitoring` for LiveBook-based process inspection
 **Syntax**: Standard Elixir function calls within LiveBook cells
 **Output**: Interactive process trees and information panels
 **Context**: Elixir/Erlang system debugging and monitoring
 
-```npl
+```fim
 ⟪kino_process_integration⟫ ↦ {
   environment: "livebook_notebook",
   target: "erlang_vm_processes",

@@ -20,7 +20,7 @@ Anime.js is a lightweight JavaScript animation library with a simple but powerfu
 10. [SVG Animations](#svg-animations)
 11. [Staggering and Sequencing](#staggering-and-sequencing)
 12. [Framework Integration](#framework-integration)
-13. [NPL-FIM Integration Patterns](#npl-fim-integration-patterns)
+13. [FIM Integration Patterns](#fim-integration-patterns)
 14. [Performance Optimization](#performance-optimization)
 15. [Troubleshooting](#troubleshooting)
 16. [Best Practices](#best-practices)
@@ -1000,12 +1000,12 @@ export class AnimatedComponent implements OnInit {
 }
 ```
 
-## NPL-FIM Integration Patterns
+## FIM Integration Patterns
 
 ### Animation Controller Architecture
 ```javascript
-// Centralized animation controller for NPL-FIM projects
-class NPLAnimationController {
+// Centralized animation controller for FIM projects
+class FIMAnimationController {
     constructor() {
         this.animations = new Map();
         this.defaultEasing = 'easeOutCubic';
@@ -1128,14 +1128,14 @@ class NPLAnimationController {
     }
 }
 
-// Global instance for NPL-FIM projects
-const nplAnimations = new NPLAnimationController();
+// Global instance for FIM projects
+const fimAnimations = new FIMAnimationController();
 ```
 
 ### Form Interaction Patterns
 ```javascript
-// Enhanced form animations for NPL-FIM user interfaces
-class NPLFormAnimations {
+// Enhanced form animations for FIM user interfaces
+class FIMFormAnimations {
     static validateField(field, isValid) {
         if (isValid) {
             anime({
@@ -1197,8 +1197,8 @@ class NPLFormAnimations {
 
 ### Page Transition System
 ```javascript
-// Page transition system for NPL-FIM navigation
-class NPLPageTransitions {
+// Page transition system for FIM navigation
+class FIMPageTransitions {
     static fadeTransition(outElement, inElement, options = {}) {
         const timeline = anime.timeline({
             easing: 'easeInOutCubic',

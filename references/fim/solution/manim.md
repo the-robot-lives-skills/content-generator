@@ -44,8 +44,8 @@ class TokenBucket(Scene):
 - Visualizing transformations, proofs, or data structures
 - YouTube/short-form companion media for written content
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜manim-animate|manim|FIM@1.0⌝
 format: mp4 | gif | png
 runtime: python + latex + ffmpeg
@@ -55,4 +55,4 @@ slides: manim-slides
 ⌞manim-animate⌟
 ```
 
-NPL agents use Manim for precise, code-driven mathematical/algorithmic animations as explainer video or animated article figures.
+FIM agents use Manim for precise, code-driven mathematical/algorithmic animations as explainer video or animated article figures.

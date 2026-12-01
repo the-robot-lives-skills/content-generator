@@ -1,4 +1,4 @@
-# NPL-FIM Network Visualization: Production Guide
+# FIM Network Visualization: Production Guide
 
 ## Table of Contents
 
@@ -68,7 +68,7 @@
 ## Graph Data Structures
 
 ### Adjacency Matrix Representation
-```npl
+```fim
 ⟪adjacency-matrix⟫
   ↦ definition: 2D array where matrix[i][j] represents edge weight between nodes i and j
   ↦ space-complexity: O(V²) where V = number of vertices
@@ -109,7 +109,7 @@ class AdjacencyMatrix {
 ```
 
 ### Adjacency List Implementation
-```npl
+```fim
 ⟪adjacency-list⟫
   ↦ definition: Array of lists where each index contains neighbors of that vertex
   ↦ space-complexity: O(V + E) where V = vertices, E = edges
@@ -174,7 +174,7 @@ class AdjacencyList {
 ```
 
 ### Edge List Structures
-```npl
+```fim
 ⟪edge-list⟫
   ↦ definition: Simple array of edge objects, each containing source and target
   ↦ space-complexity: O(E) where E = number of edges
@@ -227,7 +227,7 @@ class EdgeList {
 ## Layout Algorithms
 
 ### Force-Directed Algorithms
-```npl
+```fim
 ⟪force-directed-algorithms⟫
   ↦ principle: Physical simulation using attraction and repulsion forces
   ↦ variants: {
@@ -285,7 +285,7 @@ function createOptimizedForceSimulation(nodes, links) {
 ```
 
 ### Hierarchical Layout Methods
-```npl
+```fim
 ⟪hierarchical-layouts⟫
   ↦ tree-layout: {
     algorithm: reingold-tilford,
@@ -345,7 +345,7 @@ function createTreeLayout(rootNode, nodes, links) {
 ```
 
 ### Circular and Arc Diagrams
-```npl
+```fim
 ⟪circular-layouts⟫
   ↦ chord-diagram: {
     best-for: flow-visualization,
@@ -366,7 +366,7 @@ function createTreeLayout(rootNode, nodes, links) {
 ```
 
 ### Algorithm Selection Matrix
-```npl
+```fim
 ⟪algorithm-selection-matrix⟫
   ↦ small-networks (< 100 nodes): force-directed OR hierarchical
   ↦ medium-networks (100-1000): force-directed WITH clustering
@@ -850,7 +850,7 @@ class EnterpriseNetworkSystem {
 ## Cytoscape.js Integration
 
 ### Configuration Patterns
-```npl
+```fim
 ⟪cytoscape-config⟫
   ↦ initialization: {
     container: DOM-element,
@@ -1159,7 +1159,7 @@ class OptimizedCytoscapeRenderer {
 ## Production Templates
 
 ### Basic Network Template
-```npl
+```fim
 ⟪network-basic⟫
   ↦ structure: force-directed
   ↦ node-encoding: {
@@ -1181,7 +1181,7 @@ class OptimizedCytoscapeRenderer {
 ```
 
 ### Hierarchical Template
-```npl
+```fim
 ⟪network-hierarchy⟫
   ↦ structure: tree-layout
   ↦ orientation: top-down
@@ -1199,7 +1199,7 @@ class OptimizedCytoscapeRenderer {
 ```
 
 ### Multi-Layer Template
-```npl
+```fim
 ⟪network-multilayer⟫
   ↦ layers: relationship_types[]
   ↦ view-mode: {
@@ -1217,7 +1217,7 @@ class OptimizedCytoscapeRenderer {
 ## Layout Algorithm Selection
 
 ### Decision Matrix
-```npl
+```fim
 ⟪layout-selection⟫
   ↦ force-directed: nodes < 1000, general-purpose, dynamic-data
   ↦ circular: nodes < 200, cycle-detection, temporal-patterns
@@ -1235,7 +1235,7 @@ class OptimizedCytoscapeRenderer {
 ## Interactive Behavior Patterns
 
 ### Navigation Controls
-```npl
+```fim
 ⟪navigation-controls⟫
   ↦ pan: drag-background OR arrow-keys
   ↦ zoom: mouse-wheel OR +/- keys OR pinch-gesture
@@ -1245,7 +1245,7 @@ class OptimizedCytoscapeRenderer {
 ```
 
 ### Selection Modes
-```npl
+```fim
 ⟪selection-modes⟫
   ↦ single-select: click-node → highlight-neighbors
   ↦ multi-select: ctrl-click → aggregate-selection
@@ -1257,7 +1257,7 @@ class OptimizedCytoscapeRenderer {
 ## Visual Encoding Guidelines
 
 ### Color Strategy
-```npl
+```fim
 ⟪color-encoding⟫
   ↦ categorical: distinct-hues, max-8-categories
   ↦ sequential: single-hue-gradient, continuous-values
@@ -1274,7 +1274,7 @@ class OptimizedCytoscapeRenderer {
 ## Performance Optimization Patterns
 
 ### Level-of-Detail Strategy
-```npl
+```fim
 ⟪lod-strategy⟫
   ↦ overview-level: show-high-degree-nodes, bundle-edges, hide-labels
   ↦ intermediate-level: show-community-structure, selective-labels
@@ -1357,7 +1357,7 @@ const cy = cytoscape({
 ## Output Validation
 
 ### Automated Quality Checks
-```npl
+```fim
 ⟪validation-checks⟫
   ↦ layout-convergence: alpha < 0.01 OR max-iterations-reached
   ↦ visual-clarity: node-overlap-ratio < 0.05
@@ -1375,7 +1375,7 @@ const cy = cytoscape({
 ## Quality Assurance
 
 ### Validation Frameworks
-```npl
+```fim
 ⟪validation-frameworks⟫
   ↦ layout-quality-metrics: {
     node-overlap-ratio: overlapping-area / total-node-area,
@@ -1550,7 +1550,7 @@ ${this.generateRecommendations(assessment)}
 ```
 
 ### Debugging Workflows
-```npl
+```fim
 ⟪debugging-workflows⟫
   ↦ visual-debug-modes: [force-vectors, bounding-boxes, performance-overlay, interaction-zones]
   ↦ performance-profiling: {
@@ -1665,7 +1665,7 @@ class NetworkDebugger {
 ```
 
 ### Success Patterns
-```npl
+```fim
 ⟪success-patterns⟫
   ↦ exemplary-implementations: {
     linkedin-network: [clean-hierarchy, progressive-disclosure, smooth-navigation],

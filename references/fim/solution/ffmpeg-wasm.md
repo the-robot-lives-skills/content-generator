@@ -51,7 +51,7 @@ const url = URL.createObjectURL(new Blob([data.buffer], { type: 'image/gif' }));
 - **Offline-First Apps**: Progressive web applications
 - **Quick Prototypes**: Testing video workflows without backend
 
-### NPL-FIM Integration Pattern
+### FIM Integration Pattern
 ```yaml
 fim_interface: ffmpeg-wasm
 processor_type: video

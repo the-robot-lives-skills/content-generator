@@ -53,8 +53,8 @@ function refill(now: number) {
 - Technical content where code highlighting fidelity matters
 - Hosted, linkable SPA presentations from a Git repo
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜slidev-deck|slidev|FIM@1.0⌝
 format: slidev-markdown
 runtime: vue + vite
@@ -63,4 +63,4 @@ export: spa | pdf | png
 ⌞slidev-deck⌟
 ```
 
-NPL agents choose Slidev for technical decks needing live code, component embeds, and high-fidelity syntax highlighting.
+FIM agents choose Slidev for technical decks needing live code, component embeds, and high-fidelity syntax highlighting.

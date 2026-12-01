@@ -72,8 +72,8 @@ rackdiag {
 - Capacity planning visualization
 - Hardware inventory diagrams
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⟪rackdiag-generator⟫ {
   input: rack_specification ↦ equipment_list
   process: text → rackdiag_syntax → diagram_generation

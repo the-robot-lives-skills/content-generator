@@ -1,7 +1,7 @@
-# Mermaid Networks & Graphs - NPL-FIM Implementation Guide
+# Mermaid Networks & Graphs - FIM Implementation Guide
 
 ## Overview
-Mermaid provides powerful network and graph visualization capabilities through declarative text syntax, enabling creation of complex system architecture diagrams, network topologies, dependency graphs, and relationship mappings. This guide provides comprehensive implementation patterns for NPL-FIM artifact generation.
+Mermaid provides powerful network and graph visualization capabilities through declarative text syntax, enabling creation of complex system architecture diagrams, network topologies, dependency graphs, and relationship mappings. This guide provides comprehensive implementation patterns for FIM artifact generation.
 
 ## Quick Start Templates
 
@@ -85,10 +85,10 @@ graph LR
     MESSAGEQ --> NOTIFICATION
 ```
 
-## NPL-FIM Configuration
+## FIM Configuration
 
 ### Standard Network Diagram Configuration
-```npl
+```fim
 @fim:mermaid {
   diagram_type: "graph"
   direction: "TB|LR|RL|BT"
@@ -111,7 +111,7 @@ graph LR
 ```
 
 ### Advanced Graph Configuration
-```npl
+```fim
 @fim:mermaid {
   diagram_type: "graph"
   interactive: true
@@ -1027,7 +1027,7 @@ setInterval(cleanupDiagrams, 60000); // Every minute
 4. **Ensure keyboard navigation** works with interactive elements
 5. **Test with assistive technologies** regularly
 
-## NPL-FIM Advantages
+## FIM Advantages
 
 ### Rapid Prototyping
 - **Text-based definitions** enable version control and diff tracking
@@ -1047,4 +1047,4 @@ setInterval(cleanupDiagrams, 60000); // Every minute
 - **Consistent styling** across all diagrams
 - **Collaborative editing** through standard text editors
 
-This comprehensive guide provides all necessary components for NPL-FIM to generate sophisticated Mermaid network and graph diagrams without false starts, covering complete implementation patterns, configuration options, troubleshooting, and best practices for professional network visualization.
+This comprehensive guide provides all necessary components for FIM to generate sophisticated Mermaid network and graph diagrams without false starts, covering complete implementation patterns, configuration options, troubleshooting, and best practices for professional network visualization.

@@ -1,5 +1,5 @@
 # Document Processing
-Transform structured data into formatted documents, reports, and publications. [Documentation](https://github.com/noizu/npl-fim/docs/document-processing)
+Transform structured data into formatted documents, reports, and publications. [Documentation](https://github.com/example/fim/docs/document-processing)
 
 ## When to Use
 - Converting data analysis results into formatted reports

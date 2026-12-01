@@ -1,11 +1,11 @@
 # Python Code Generation
-Generate Python code artifacts for automation, web development, data processing, and system integration using NPL-FIM.
+Generate Python code artifacts for automation, web development, data processing, and system integration using FIM.
 [Documentation](https://docs.python.org/3/)
 
 ## WWHW
 **What:** Create Python scripts, modules, packages, and applications across diverse domains
 **Why:** Accelerate development, ensure code consistency, and implement best practices automatically
-**How:** Transform requirements into production-ready Python code through NPL-FIM structured prompting
+**How:** Transform requirements into production-ready Python code through FIM structured prompting
 **When:** Building APIs, automating workflows, processing data, or developing any Python-based solution
 
 ## When to Use

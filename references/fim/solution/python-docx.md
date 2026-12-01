@@ -51,8 +51,8 @@ doc.save("handbook.docx")
 - Converting validated article abstracts into editable DOCX
 - Deliverables where the recipient expects to edit in Word
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜docx-author|docx|FIM@1.0⌝
 format: docx
 builder: python-docx | docxtpl | pandoc
@@ -62,4 +62,4 @@ output: editable-word-doc
 ⌞docx-author⌟
 ```
 
-NPL agents author DOCX (via python-docx or a docxtpl template) when the deliverable must be an editable Word document rather than a fixed PDF.
+FIM agents author DOCX (via python-docx or a docxtpl template) when the deliverable must be an editable Word document rather than a fixed PDF.

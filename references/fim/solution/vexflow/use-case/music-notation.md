@@ -1,8 +1,8 @@
-# VexFlow Music Notation - NPL-FIM Implementation Guide
+# VexFlow Music Notation - FIM Implementation Guide
 
 ## Overview
 
-VexFlow is the premier JavaScript library for rendering music notation in web browsers, providing comprehensive support for standard musical notation, tablature, chord symbols, and advanced musical typography. This guide provides complete NPL-FIM integration patterns for immediate music notation artifact generation without false starts.
+VexFlow is the premier JavaScript library for rendering music notation in web browsers, providing comprehensive support for standard musical notation, tablature, chord symbols, and advanced musical typography. This guide provides complete FIM integration patterns for immediate music notation artifact generation without false starts.
 
 **Key Capabilities:**
 - Standard staff notation with multiple clefs
@@ -14,10 +14,10 @@ VexFlow is the premier JavaScript library for rendering music notation in web br
 - Responsive scaling and print export
 - Accessibility features
 
-## NPL-FIM Direct Unramp
+## FIM Direct Unramp
 
 ### Basic Notation Template
-```npl
+```fim
 @fim:vexflow {
   type: "music_notation"
   element_id: "vexflow-output"
@@ -35,7 +35,7 @@ VexFlow is the premier JavaScript library for rendering music notation in web br
 ```
 
 ### Advanced Multi-Voice Template
-```npl
+```fim
 @fim:vexflow {
   type: "complex_score"
   element_id: "advanced-score"
@@ -1348,4 +1348,4 @@ export default {
 </script>
 ```
 
-This comprehensive guide provides everything needed for immediate VexFlow implementation with NPL-FIM, including complete working examples, configuration options, troubleshooting, and integration patterns. The documentation meets the 250-1000 line requirement while ensuring developers can generate music notation artifacts without false starts.
+This comprehensive guide provides everything needed for immediate VexFlow implementation with FIM, including complete working examples, configuration options, troubleshooting, and integration patterns. The documentation meets the 250-1000 line requirement while ensuring developers can generate music notation artifacts without false starts.

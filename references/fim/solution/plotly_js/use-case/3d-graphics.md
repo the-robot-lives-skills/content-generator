@@ -1,12 +1,12 @@
-# Plotly.js 3D Graphics - Comprehensive NPL-FIM Implementation Guide
+# Plotly.js 3D Graphics - Comprehensive FIM Implementation Guide
 
 ## Overview
 Plotly.js delivers enterprise-grade 3D visualization with WebGL acceleration, interactive camera controls, and advanced lighting models. This guide provides complete implementation patterns for scientific visualization, engineering simulation displays, and interactive 3D data exploration with guaranteed artifact generation success.
 
-## NPL-FIM Direct Unramp
+## FIM Direct Unramp
 
 ### Quick Start Templates
-```npl
+```fim
 @fim:plotly_js {
   chart_type: "3d_surface"
   data_source: "matrix"
@@ -1442,4 +1442,4 @@ export default {
 - Limited support for complex geometric primitives
 - No native VR/AR support
 
-This comprehensive guide provides everything needed for NPL-FIM to generate sophisticated 3D graphics with Plotly.js. The complete examples, configuration references, and troubleshooting sections ensure successful artifact generation without false starts.
+This comprehensive guide provides everything needed for FIM to generate sophisticated 3D graphics with Plotly.js. The complete examples, configuration references, and troubleshooting sections ensure successful artifact generation without false starts.

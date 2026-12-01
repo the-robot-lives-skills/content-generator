@@ -16,7 +16,7 @@
 - [Mathematical Functions](#mathematical-functions)
 - [Advanced Features](#advanced-features)
 - [Integration Patterns](#integration-patterns)
-- [NPL-FIM Integration](#npl-fim-integration)
+- [FIM Integration](#fim-integration)
 - [Performance Optimization](#performance-optimization)
 - [Troubleshooting](#troubleshooting)
 - [Best Practices](#best-practices)
@@ -753,12 +753,12 @@ report << "Mean value: " << sum(yData)/yData.length << endl;
 report << "\end{document}" << endl;
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 
 ### Semantic Enhancement Patterns
 ```asymptote
-// NPL-FIM semantic annotation system
-import "npl_asymptote_bridge";
+// FIM semantic annotation system
+import "fim_asymptote_bridge";
 
 // Mathematical entity recognition
 struct MathEntity {
@@ -766,7 +766,7 @@ struct MathEntity {
     string notation;    // LaTeX representation
     triple[] domain;    // Definition domain
     pen style;         // Visual representation
-    string semantic;   // NPL semantic tag
+    string semantic;   // FIM semantic tag
 }
 
 MathEntity createFunction(string expr, pair domain, string semantic="") {
@@ -778,17 +778,17 @@ MathEntity createFunction(string expr, pair domain, string semantic="") {
     return entity;
 }
 
-// NPL integration bridge
-void nplAnnotate(MathEntity entity, pair position) {
-    // Generate NPL metadata
-    string nplTag = "⟨" + entity.semantic + "⟩";
-    string annotation = nplTag + entity.notation;
+// FIM integration bridge
+void fimAnnotate(MathEntity entity, pair position) {
+    // Generate FIM metadata
+    string fimTag = "⟨" + entity.semantic + "⟩";
+    string annotation = fimTag + entity.notation;
 
     // Visual annotation
     label(annotation, position, fontsize(8), gray);
 
-    // Export to NPL-FIM system
-    nplExport(entity.type, entity.notation, entity.semantic, position);
+    // Export to FIM system
+    fimExport(entity.type, entity.notation, entity.semantic, position);
 }
 
 // Example usage
@@ -799,19 +799,19 @@ MathEntity sinFunc = createFunction("\\sin(x)e^{-x/4}", (-1, 4*pi),
                                   "mathematical.damped_oscillation");
 
 draw(graph(f, 0, 4*pi, 200), blue+linewidth(1.5));
-nplAnnotate(sinFunc, (2*pi, 0.5));
+fimAnnotate(sinFunc, (2*pi, 0.5));
 
 // Geometric entity integration
 MathEntity circle = createGeometry("circle", "\\mathcal{C}",
                                   "geometric.circle.unit");
 draw(circle((0, -0.5), 0.3), red);
-nplAnnotate(circle, (0.5, -0.5));
+fimAnnotate(circle, (0.5, -0.5));
 ```
 
-### NPL Diagram Export
+### FIM Diagram Export
 ```asymptote
-// NPL diagram generation system
-struct NPLDiagram {
+// FIM diagram generation system
+struct FIMDiagram {
     string title;
     string[] entities;
     string[] relationships;
@@ -826,7 +826,7 @@ struct NPLDiagram {
         relationships.push(rel);
     }
 
-    string generateNPL() {
+    string generateFIM() {
         string output = "## " + title + "\n\n";
         output += "### Entities\n";
         for(string entity : entities) {
@@ -841,7 +841,7 @@ struct NPLDiagram {
 }
 
 // Mathematical proof visualization
-NPLDiagram proof;
+FIMDiagram proof;
 proof.title = "Pythagorean Theorem Visualization";
 proof.addEntity("$\\triangle ABC$", "geometric.triangle.right", blue);
 proof.addEntity("$a^2 + b^2 = c^2$", "mathematical.equation.fundamental", red);
@@ -861,14 +861,14 @@ draw(squareA, green+opacity(0.3));
 draw(squareB, yellow+opacity(0.3));
 draw(squareC, red+opacity(0.3));
 
-// Export NPL representation
-file nplOutput = output("proof_diagram.npl");
-nplOutput << proof.generateNPL();
+// Export FIM representation
+file fimOutput = output("proof_diagram.fim");
+fimOutput << proof.generateFIM();
 ```
 
-### Advanced NPL Semantic Mapping
+### Advanced FIM Semantic Mapping
 ```asymptote
-// NPL semantic graph integration
+// FIM semantic graph integration
 import graph;
 
 struct SemanticNode {
@@ -881,7 +881,7 @@ struct SemanticNode {
     void addConnection(string target) { connections.push(target); }
 }
 
-struct NPLSemanticGraph {
+struct FIMSemanticGraph {
     SemanticNode[] nodes;
 
     void addNode(string concept, pair pos) {
@@ -921,8 +921,8 @@ struct NPLSemanticGraph {
         }
     }
 
-    string exportNPL() {
-        string output = "# NPL Semantic Graph\n\n";
+    string exportFIM() {
+        string output = "# FIM Semantic Graph\n\n";
         for(SemanticNode node : nodes) {
             output += "## " + node.concept + "\n";
             for(string prop : node.properties) {
@@ -940,7 +940,7 @@ struct NPLSemanticGraph {
 // Mathematical concept mapping
 size(500, 400);
 
-NPLSemanticGraph conceptMap;
+FIMSemanticGraph conceptMap;
 conceptMap.addNode("calculus.derivative", (0, 2));
 conceptMap.addNode("calculus.integral", (2, 2));
 conceptMap.addNode("analysis.limit", (1, 3));
@@ -955,8 +955,8 @@ conceptMap.connect("calculus.derivative", "physics.velocity", "physical_applicat
 conceptMap.visualize();
 
 // Export semantic representation
-file semanticOutput = output("mathematical_concepts.npl");
-semanticOutput << conceptMap.exportNPL();
+file semanticOutput = output("mathematical_concepts.fim");
+semanticOutput << conceptMap.exportFIM();
 ```
 
 ## Performance Optimization
@@ -1515,6 +1515,6 @@ void addVersionInfo() {
 ---
 
 **License**: GNU Lesser General Public License (LGPL) v3.0
-**Compatibility**: Asymptote 2.85+ | LaTeX 2021+ | NPL-FIM 1.0+
+**Compatibility**: Asymptote 2.85+ | LaTeX 2021+ | FIM 1.0+
 **Last Updated**: 2024-01-15
 **Document Version**: 2.1.0

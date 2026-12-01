@@ -1,11 +1,11 @@
 # Mathematical & Scientific Notation
-Generate mathematical equations, proofs, scientific formulas, and data visualizations using NPL-FIM.
+Generate mathematical equations, proofs, scientific formulas, and data visualizations using FIM.
 [Documentation](https://katex.org/docs/supported.html)
 
 ## WWHW
 **What:** Create mathematical notation, scientific formulas, proofs, and analytical plots
 **Why:** Communicate complex mathematical and scientific concepts clearly and accurately
-**How:** Use LaTeX/KaTeX, matplotlib, R, or specialized scientific notation through NPL-FIM
+**How:** Use LaTeX/KaTeX, matplotlib, R, or specialized scientific notation through FIM
 **When:** Research papers, educational content, data analysis, or technical documentation
 
 ## When to Use

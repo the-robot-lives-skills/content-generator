@@ -61,13 +61,13 @@ pandoc input.md --lua-filter=filter.lua -o output.pdf
 ## Best For
 `document-conversion`, `academic-writing`, `publishing-workflows`, `format-migration`, `book-generation`
 
-## NPL-FIM Integration
+## FIM Integration
 ```typescript
-// Generate multiple output formats from NPL documentation
-const nplDoc = fim.parseNPL("npl-spec.md");
-await fim.pandoc(nplDoc, {
+// Generate multiple output formats from FIM documentation
+const fimDoc = fim.parseFIM("fim-spec.md");
+await fim.pandoc(fimDoc, {
   outputs: ['pdf', 'html', 'epub'],
-  template: 'npl-template',
-  metadata: { author: 'NPL Team', version: '1.0' }
+  template: 'fim-template',
+  metadata: { author: 'FIM Team', version: '1.0' }
 });
 ```

@@ -51,7 +51,7 @@ analyzer.draw_graph("output.svg")
 - Tool chain complexity
 - Synthesis required
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: [yosys, netlistsvg, pyverilog]
 input: verilog|systemverilog

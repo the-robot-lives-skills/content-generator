@@ -1,7 +1,7 @@
-# D3.js Networks & Graphs - NPL-FIM Solution Guide
+# D3.js Networks & Graphs - FIM Solution Guide
 
-## NPL-FIM Direct Integration
-```npl
+## FIM Direct Integration
+```fim
 @fim:d3_js:networks {
   artifact: "interactive_network_visualization"
   layout: "force_directed|hierarchical|circular|matrix"
@@ -1777,10 +1777,10 @@ interface NetworkConfig {
 }
 ```
 
-## NPL-FIM Directive Patterns
+## FIM Directive Patterns
 
 ### Complete Network Generation
-```npl
+```fim
 @fim:d3_js:networks:complete {
     layout: "force_directed"
     nodes: 50
@@ -1794,7 +1794,7 @@ interface NetworkConfig {
 ```
 
 ### Specific Use Case Templates
-```npl
+```fim
 @fim:d3_js:networks:social {
     data_source: "social_media_api"
     layout: "force_directed"
@@ -1865,4 +1865,4 @@ interface NetworkConfig {
 - Cross-platform compatibility is critical
 - Real-time collaboration features are needed
 
-This comprehensive guide provides everything needed for NPL-FIM to generate production-ready D3.js network visualizations with complete implementation details, troubleshooting guidance, and real-world integration examples.
+This comprehensive guide provides everything needed for FIM to generate production-ready D3.js network visualizations with complete implementation details, troubleshooting guidance, and real-world integration examples.

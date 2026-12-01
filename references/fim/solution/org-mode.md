@@ -6,7 +6,7 @@
 ## Basic Syntax
 ```org
 #+TITLE: Building a Rate Limiter
-#+AUTHOR: Keith
+#+AUTHOR: Acme
 #+OPTIONS: toc:2 num:nil
 
 * Overview
@@ -50,8 +50,8 @@ print(f"{rate} req/s")
 - Authoring pipeline where one source feeds both PDF and web
 - Hugo-backed sites via ox-hugo for Emacs-centric writers
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜org-author|org|FIM@1.0⌝
 format: org-mode
 export: html | latex-pdf | markdown | odt
@@ -60,4 +60,4 @@ publish: org-publish | ox-hugo
 ⌞org-author⌟
 ```
 
-NPL agents use Org-mode when a deliverable needs literate code execution plus multi-target export from a single plain-text source.
+FIM agents use Org-mode when a deliverable needs literate code execution plus multi-target export from a single plain-text source.

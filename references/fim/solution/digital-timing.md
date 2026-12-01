@@ -48,7 +48,7 @@ td.render()
 - Limited standardization
 - Manual timing entry
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: [tikz-timing, wavedrom, custom]
 features: [bus, clock, annotations]

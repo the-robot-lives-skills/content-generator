@@ -1,4 +1,4 @@
-# NPL-FIM: holoviews
+# FIM: holoviews
 🔄 Data analysis and visualization with automatic plots
 
 ## Installation

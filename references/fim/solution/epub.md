@@ -8,7 +8,7 @@
 # Markdown -> EPUB with Pandoc (fastest path)
 pandoc book.md -o book.epub \
   --metadata title="The Rate Limiting Handbook" \
-  --metadata author="Keith" \
+  --metadata author="Acme" \
   --toc --toc-depth=2 \
   --epub-cover-image=cover.png \
   --css=epub.css
@@ -19,7 +19,7 @@ from ebooklib import epub
 book = epub.EpubBook()
 book.set_identifier("id-001")
 book.set_title("The Rate Limiting Handbook")
-book.add_author("Keith")
+book.add_author("Acme")
 c1 = epub.EpubHtml(title="Intro", file_name="intro.xhtml",
                    content="<h1>Intro</h1><p>Hello.</p>")
 book.add_item(c1)
@@ -55,8 +55,8 @@ epub.write_epub("book.epub", book)
 - Compiling a blog series into a downloadable guide
 - Multi-format publishing (EPUB + PDF) from one Markdown source
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜epub-build|epub|FIM@1.0⌝
 format: epub3
 source: markdown
@@ -67,4 +67,4 @@ derive: mobi (kindle-previewer)
 ⌞epub-build⌟
 ```
 
-NPL agents package long-form content as EPUB (commonly via Pandoc) when the deliverable is a distributable or sellable ebook, optionally deriving a Kindle MOBI.
+FIM agents package long-form content as EPUB (commonly via Pandoc) when the deliverable is a distributable or sellable ebook, optionally deriving a Kindle MOBI.

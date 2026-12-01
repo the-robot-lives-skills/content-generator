@@ -50,8 +50,8 @@ A '''rate limiter''' controls request flow. It is ''essential'' for APIs.
 - Syndicating Markdown articles to a wiki via Pandoc conversion
 - Bulk page generation/updates through the MediaWiki API
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜mediawiki-publish|wikitext|FIM@1.0⌝
 format: wikitext
 convert_from: markdown (pandoc)
@@ -60,4 +60,4 @@ features: [templates, categories, references]
 ⌞mediawiki-publish⌟
 ```
 
-NPL agents emit wikitext (often via Pandoc from Markdown) when the distribution target is a MediaWiki-based knowledge base.
+FIM agents emit wikitext (often via Pandoc from Markdown) when the distribution target is a MediaWiki-based knowledge base.

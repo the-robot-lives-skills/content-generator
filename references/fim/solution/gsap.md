@@ -61,7 +61,7 @@ gsap.fromTo(".text",
 );
 ```
 
-## NPL-FIM Integration
+## FIM Integration
 ```javascript
 // Advanced animation controller
 const gsapController = {

@@ -1,5 +1,5 @@
 # Geospatial Mapping with Leaflet.js
-**NPL-FIM Direct Implementation Guide**
+**FIM Direct Implementation Guide**
 
 Interactive web mapping for geographic data visualization, spatial analysis, and location-based applications with comprehensive Leaflet.js integration.
 
@@ -1568,4 +1568,4 @@ const performanceMonitor = new MapPerformanceMonitor(map);
 - **Advanced analytics**: Limited built-in spatial analysis tools
 - **Styling**: Less advanced styling compared to Mapbox Studio
 
-This comprehensive guide provides immediate implementation capability for Leaflet.js geospatial mapping applications, ensuring NPL-FIM systems can generate complete, working solutions without false starts or incomplete implementations.
+This comprehensive guide provides immediate implementation capability for Leaflet.js geospatial mapping applications, ensuring FIM systems can generate complete, working solutions without false starts or incomplete implementations.

@@ -58,7 +58,7 @@ mammoth.convertToHtml({path: "document.docx"}, options);
 - Clean HTML generation from DOCX files
 - CMS integration
 
-## NPL-FIM Integration
+## FIM Integration
 ```typescript
 interface MammothConverter extends FIMNode {
     type: 'document-converter';

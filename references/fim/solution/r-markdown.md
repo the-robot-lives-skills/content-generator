@@ -64,7 +64,7 @@ ggplot(data, aes(x = x, y = y)) +
 - Reproducible scientific workflows
 - Automated reporting systems
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 fim_type: r-markdown
 capabilities:

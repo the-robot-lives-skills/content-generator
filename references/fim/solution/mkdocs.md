@@ -52,8 +52,8 @@ plugins:
 - Software user guides
 - Technical tutorials
 
-## NPL-FIM Integration
-```npl
+## FIM Integration
+```fim
 ⌜mkdocs-builder|mkdocs|FIM@1.0⌝
 format: markdown
 config: mkdocs.yml
@@ -63,4 +63,4 @@ deploy: github-pages | netlify | custom
 ⌞mkdocs-builder⌟
 ```
 
-NPL agents can generate MkDocs-ready documentation structures, automate site building, and integrate with CI/CD pipelines through FIM's documentation interface.
+FIM agents can generate MkDocs-ready documentation structures, automate site building, and integrate with CI/CD pipelines through FIM's documentation interface.

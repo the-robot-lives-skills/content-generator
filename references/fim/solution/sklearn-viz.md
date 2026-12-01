@@ -1,4 +1,4 @@
-# NPL-FIM: sklearn-viz
+# FIM: sklearn-viz
 🤖 Machine learning visualization tools from scikit-learn
 
 ## Installation

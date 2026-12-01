@@ -65,7 +65,7 @@ element.innerHTML = symbols.trebleClef + symbols.quarterNote;
 - Digital sheet music
 - Music theory tools
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 smufl:
   type: font-standard

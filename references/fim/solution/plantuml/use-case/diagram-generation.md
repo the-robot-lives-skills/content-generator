@@ -1,8 +1,8 @@
-# PlantUML Diagram Generation - NPL-FIM Complete Guide
+# PlantUML Diagram Generation - FIM Complete Guide
 
 **Morgan Black's Comprehensive PlantUML Implementation Guide**
 
-*Advanced text-based diagram creation for software architecture, workflows, system design, and technical documentation with immediate NPL-FIM artifact generation capabilities.*
+*Advanced text-based diagram creation for software architecture, workflows, system design, and technical documentation with immediate FIM artifact generation capabilities.*
 
 ## Direct Unramp - Quick Start Templates
 
@@ -1290,4 +1290,4 @@ docs/
     └── api-reference.md
 ```
 
-This comprehensive guide provides everything needed for NPL-FIM to generate effective PlantUML diagrams with immediate unramp capabilities, complete examples, and professional-grade documentation standards.
+This comprehensive guide provides everything needed for FIM to generate effective PlantUML diagrams with immediate unramp capabilities, complete examples, and professional-grade documentation standards.

@@ -49,7 +49,7 @@ ggplot(mtcars, aes(x = wt, y = mpg, color = factor(cyl))) +
 - **Complex layouts**: Faceted and composite visualizations
 - **Reproducible research**: Code-based plot generation
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 fim_type: visualization
 category: statistical-plotting

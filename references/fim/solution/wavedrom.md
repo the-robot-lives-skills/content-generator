@@ -39,7 +39,7 @@ pip install wavedrom
 - No complex protocol diagrams
 - Browser dependency for editing
 
-## NPL-FIM Integration
+## FIM Integration
 ```yaml
 renderer: wavedrom
 format: json

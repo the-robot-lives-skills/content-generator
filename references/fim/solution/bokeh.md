@@ -1,4 +1,4 @@
-# NPL-FIM: bokeh
+# FIM: bokeh
 🔲 Interactive visualization library for web browsers
 
 ## Installation
